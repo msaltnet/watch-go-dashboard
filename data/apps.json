@@ -1790,29 +1790,6 @@
       "play_checked_at": "2026-12-12T18:20:17.537+09:00",
       "fetch_status": "ok",
       "last_successful_fetch": "2026-12-12T18:20:17.537+09:00"
-    },
-    {
-      "id": 209,
-      "name": "MapLog: Route & Trip Logger",
-      "identity": "워치에서 원터치로 이동을 기록하고 폰 지도로 돌아보는 이동 기록 앱",
-      "package": "com.watch_go.maplog",
-      "landing": "https://watch-go.com/209",
-      "repo": "msaltnet/map-log",
-      "overview_html": null,
-      "updates": [],
-      "latest_version": null,
-      "latest_update_date": null,
-      "latest_update_label": null,
-      "icon_url": null,
-      "play_version": null,
-      "play_installs": null,
-      "play_updated": null,
-      "play_rating": null,
-      "play_rating_count": null,
-      "play_status": "not_found",
-      "play_checked_at": "2026-12-12T18:20:17.537+09:00",
-      "fetch_status": "no_docs",
-      "last_successful_fetch": null
     }
   ]
 }
