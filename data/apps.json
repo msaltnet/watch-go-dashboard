@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-15T22:49:18.742+09:00",
+  "built_at": "2026-12-16T17:26:51.826+09:00",
   "stats": {
     "total": 24,
     "succeeded": 24,
@@ -106,9 +106,9 @@
       "play_rating": 3.7,
       "play_rating_count": 79,
       "play_status": "ok",
-      "play_checked_at": "2026-12-15T22:49:18.742+09:00",
+      "play_checked_at": "2026-12-16T17:26:51.826+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-15T22:49:18.742+09:00"
+      "last_successful_fetch": "2026-12-16T17:26:51.826+09:00"
     },
     {
       "id": 102,
@@ -156,9 +156,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-15T22:49:18.742+09:00",
+      "play_checked_at": "2026-12-16T17:26:51.826+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-15T22:49:18.742+09:00"
+      "last_successful_fetch": "2026-12-16T17:26:51.826+09:00"
     },
     {
       "id": 107,
@@ -193,9 +193,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-15T22:49:18.742+09:00",
+      "play_checked_at": "2026-12-16T17:26:51.826+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-15T22:49:18.742+09:00"
+      "last_successful_fetch": "2026-12-16T17:26:51.826+09:00"
     },
     {
       "id": 108,
@@ -230,9 +230,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-15T22:49:18.742+09:00",
+      "play_checked_at": "2026-12-16T17:26:51.826+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-15T22:49:18.742+09:00"
+      "last_successful_fetch": "2026-12-16T17:26:51.826+09:00"
     },
     {
       "id": 103,
@@ -268,9 +268,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-15T22:49:18.742+09:00",
+      "play_checked_at": "2026-12-16T17:26:51.826+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-15T22:49:18.742+09:00"
+      "last_successful_fetch": "2026-12-16T17:26:51.826+09:00"
     },
     {
       "id": 104,
@@ -312,9 +312,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-15T22:49:18.742+09:00",
+      "play_checked_at": "2026-12-16T17:26:51.826+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-15T22:49:18.742+09:00"
+      "last_successful_fetch": "2026-12-16T17:26:51.826+09:00"
     },
     {
       "id": 105,
@@ -356,9 +356,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-15T22:49:18.742+09:00",
+      "play_checked_at": "2026-12-16T17:26:51.826+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-15T22:49:18.742+09:00"
+      "last_successful_fetch": "2026-12-16T17:26:51.826+09:00"
     },
     {
       "id": 106,
@@ -394,9 +394,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-15T22:49:18.742+09:00",
+      "play_checked_at": "2026-12-16T17:26:51.826+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-15T22:49:18.742+09:00"
+      "last_successful_fetch": "2026-12-16T17:26:51.826+09:00"
     },
     {
       "id": 109,
@@ -426,9 +426,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-15T22:49:18.742+09:00",
+      "play_checked_at": "2026-12-16T17:26:51.826+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-15T22:49:18.742+09:00"
+      "last_successful_fetch": "2026-12-16T17:26:51.826+09:00"
     },
     {
       "id": 110,
@@ -458,9 +458,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-15T22:49:18.742+09:00",
+      "play_checked_at": "2026-12-16T17:26:51.826+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-15T22:49:18.742+09:00"
+      "last_successful_fetch": "2026-12-16T17:26:51.826+09:00"
     },
     {
       "id": 111,
@@ -490,9 +490,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-15T22:49:18.742+09:00",
+      "play_checked_at": "2026-12-16T17:26:51.826+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-15T22:49:18.742+09:00"
+      "last_successful_fetch": "2026-12-16T17:26:51.826+09:00"
     },
     {
       "id": 112,
@@ -522,9 +522,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-15T22:49:18.742+09:00",
+      "play_checked_at": "2026-12-16T17:26:51.826+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-15T22:49:18.742+09:00"
+      "last_successful_fetch": "2026-12-16T17:26:51.826+09:00"
     },
     {
       "id": 113,
@@ -550,13 +550,13 @@
       "latest_update_label": null,
       "play_version": "1.0.0",
       "play_installs": "1+",
-      "play_updated": "2026-11-14",
+      "play_updated": "2026-11-13",
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-15T22:49:18.742+09:00",
+      "play_checked_at": "2026-12-16T17:26:51.826+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-15T22:49:18.742+09:00"
+      "last_successful_fetch": "2026-12-16T17:26:51.826+09:00"
     },
     {
       "id": 114,
@@ -586,9 +586,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-15T22:49:18.742+09:00",
+      "play_checked_at": "2026-12-16T17:26:51.826+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-15T22:49:18.742+09:00"
+      "last_successful_fetch": "2026-12-16T17:26:51.826+09:00"
     },
     {
       "id": 115,
@@ -611,9 +611,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-15T22:49:18.742+09:00",
+      "play_checked_at": "2026-12-16T17:26:51.826+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-15T22:49:18.742+09:00"
+      "last_successful_fetch": "2026-12-16T17:26:51.826+09:00"
     },
     {
       "id": 200,
@@ -625,6 +625,12 @@
       "branch": "master",
       "overview_html": "<h1>Double Check — Overview</h1>\n<p>Android 모바일 앱과 Wear OS 워치 앱을 함께 제공하는 재사용 가능한 체크리스트 앱입니다. 완료 후 항목이 사라지는 일반 투두와 달리, \"리셋\" 한 번으로 같은 리스트를 반복해서 쓸 수 있도록 설계했습니다. 장보기, 여행 짐, 일상 루틴처럼 주기적으로 반복되는 체크 작업에 최적화되어 있습니다.</p>\n<h2>주요 기능</h2>\n<p>괄호에는 해당 기능을 처음 지원하는 버전을 표시합니다.</p>\n<ul>\n<li><strong>재사용 체크리스트</strong> — \"리셋\" 버튼으로 모든 항목을 한 번에 미체크 상태로 되돌려 리스트 전체를 반복 사용</li>\n<li><strong>반복 자동 리셋 (v9.0.0)</strong> — 매일·평일·선택 요일, 30분 단위 시각 설정. 폰·Wear 각각 다음 일정 하나를 비정확 예약하며 폰·위젯·Wear·Tile 접근 시 누락 일정을 보정. 공유 모드의 동일 일정은 공통 회차로 수렴.</li>\n<li><strong>리셋 기록 (v10.0.0)</strong> — 수동·자동 리셋 직전 회차의 종료 일시와 완료 수/전체 수를 리스트당 최근 100개까지 보관. 체크·해제가 한 번이라도 있었던 회차를 기록하고, 체크 공유 중 폰·워치가 오프라인에서 남긴 같은 회차는 하나로 병합. JSON 백업(schemaVersion 2)에 포함.</li>\n<li><strong>체크 알림 (v10.0.0)</strong> — 휴대폰 목록당 반복 일정 하나, 10분 단위 시각·직접 요일·미완료 조건. 비정확 예약, 차단 안내, 상세 진입과 개인 백업 설정 보존. Wear는 시스템 미러링만 사용.</li>\n<li><strong>실행 취소 (v9.0.0)</strong> — 모바일에서 수동 리셋·항목 삭제·휴지통 이동 직후 작업을 한 번 되돌림. 자동 리셋·영구 삭제·백업 교체는 대상 아님.</li>\n<li><strong>Wear OS 동기화</strong> — 워치에서 항목 체크. 모바일 → 워치 내용 공유, 저장 완료 응답에 기반한 기기별 상태와 재시도(구버전은 타임스탬프 기반 차분 전송 유지)</li>\n<li><strong>선택적 체크 공유 (v9.0.0)</strong> — 기본 꺼짐, 앱 전체 설정, 오프라인 인과 병합·리셋 회차·기기별 저장 확인. 공통 Kotlin 모델과 DataClient Asset, Room 및 Wear 원자적 저장.</li>\n<li><strong>체크리스트 진행 상태 타일 (v10.0.0)</strong> — 타일마다 리스트를 골라 완료 수/전체 수와 남은 수를 확인. 워치에 저장된 체크·자동 리셋 상태를 사용하고, 타일을 누르면 해당 리스트로 이동.</li>\n<li><strong>최근 목록 Tile (v8.5.0)</strong> — 워치에서 최근 사용한 리스트 제목을 확인하고 눌러 앱에서 열기</li>\n<li><strong>워치페이스 컴플리케이션 (v10.2.0)</strong> — 슬롯마다 리스트를 골라 완료 수/전체 수를 워치페이스에 표시. 제목은 표시하지 않음.</li>\n<li><strong>홈 화면 위젯</strong> — 앱을 열지 않고 위젯에서 바로 항목 체크</li>\n<li><strong>URL 공유</strong> — 리스트를 <code>https://watch-go.com/double-check?k=…</code> 링크로 만들어 지인에게 전달, 링크 열면 바로 가져오기</li>\n<li><strong>Explore 게시판</strong> — 다른 사용자가 공유한 리스트(장보기/여행/운동 등)를 카테고리별로 탐색하고 다운로드</li>\n<li><strong>Google 로그인 업로드</strong> — 내 리스트를 공개 게시판에 공유 (조회·다운로드는 로그인 불필요)</li>\n<li><strong>휴지통</strong> — 삭제한 리스트 복원</li>\n<li><strong>데이터 백업 (v8.5.0)</strong> — 전체 리스트·설정을 JSON 파일로 저장하고 병합 또는 전체 교체로 복원. v10.0.0부터 리셋 기록도 포함.</li>\n<li><strong>오프라인 우선</strong> — 로컬 Room DB에 저장, 계정·동기화 서버 의존 없음</li>\n</ul>\n",
       "updates": [
+        {
+          "version": "v10.5.0",
+          "date": "2026-12-16",
+          "label": null,
+          "items_html": "<ul>\n<li><strong>키보드 사용 시 화면이 회색으로 덮이던 문제 수정</strong> — 블루투스·하드웨어 키보드로 리스트를 편집한 뒤 돌아오면 화면 전체가 회색빛으로 덮여 앱을 다시 실행해야 했던 문제를 고쳤습니다.</li>\n<li><strong>앱 안에서 바로 의견 보내기</strong> — 정보 화면의 &quot;의견 보내기&quot;에서 메일 앱 없이 간단한 메시지를 바로 보낼 수 있습니다. 기존처럼 이메일로 보낼 수도 있습니다.</li>\n<li><strong>AI 도우미 wagco에게 사용법 물어보기</strong> — 정보 화면의 &quot;wagco · AI 도우미&quot;에서 앱 사용법을 물어보면 공식 도움말을 근거로 답과 출처를 보여 줍니다. 답할 수 없을 때는 공식 도움말과 문의로 안내합니다.</li>\n</ul>\n"
+        },
         {
           "version": "v10.2.0",
           "date": "2026-11-30",
@@ -698,8 +704,8 @@
           "items_html": "<ul>\n<li>첫 릴리스</li>\n</ul>\n"
         }
       ],
-      "latest_version": "v10.2.0",
-      "latest_update_date": "2026-11-30",
+      "latest_version": "v10.5.0",
+      "latest_update_date": "2026-12-16",
       "latest_update_label": null,
       "icon_url": "https://watch-go.com/200/icon.png",
       "play_version": "10.2.0",
@@ -707,10 +713,10 @@
       "play_updated": "2026-11-30",
       "play_rating": null,
       "play_rating_count": null,
-      "play_status": "ok",
+      "play_status": "parse_failed",
       "play_checked_at": "2026-12-15T22:49:18.742+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-15T22:49:18.742+09:00"
+      "last_successful_fetch": "2026-12-16T17:26:51.826+09:00"
     },
     {
       "id": 201,
@@ -888,9 +894,9 @@
       "play_rating": 3.7,
       "play_rating_count": 111,
       "play_status": "ok",
-      "play_checked_at": "2026-12-15T22:49:18.742+09:00",
+      "play_checked_at": "2026-12-16T17:26:51.826+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-15T22:49:18.742+09:00"
+      "last_successful_fetch": "2026-12-16T17:26:51.826+09:00"
     },
     {
       "id": 202,
@@ -902,6 +908,12 @@
       "branch": "master",
       "overview_html": "<h1>My Photo Watch Frame — Overview</h1>\n<p>Wear OS 워치를 개인 사진 액자로 바꾸는 앱입니다. 모바일 갤러리에서 선택한 사진을 워치 앱의 전체 화면, 타일, 호환 워치페이스의 사진 컴플리케이션에 표시할 수 있습니다. 홈 화면 위젯으로 같은 사진을 폰에도 표시할 수 있습니다.</p>\n<h2>주요 기능</h2>\n<ul>\n<li><strong>전체 화면 사진 액자</strong> — Wear 앱에서 동기화된 사진과 시계를 전체 화면에 렌더링</li>\n<li><strong>포토 컴플리케이션</strong> — 다른 호환 워치페이스 위에 미니 사진 앨범 표시</li>\n<li><strong>사진 1·사진 2 컴플리케이션 (v9.7.1)</strong> — 호환 워치페이스의 두 이미지 슬롯에 앨범에서 서로 다른 사진을 공급. 폰 사진 편집 화면에서 슬롯별 사진을 고정할 수 있음.</li>\n<li><strong>D-Day 컴플리케이션 (v9.2.0)</strong> — 제목과 남은 일수 또는 지난 일수를 호환 워치페이스의 긴 텍스트 슬롯에 표시. 저장된 이벤트는 워치 현지 날짜를 기준으로 오프라인에서도 계산.</li>\n<li><strong>사진 전송</strong> — 갤러리에서 여러 장을 고르거나 공유 메뉴에서 사진을 가져와 워치로 전송. 보관할 수 있는 사진 수는 워치 저장 공간에 따라 달라짐.</li>\n<li><strong>ML Kit 얼굴 중심 크롭</strong> — 얼굴을 인식해 인물이 중앙에 오도록 자동 크롭</li>\n<li><strong>2x2 / 4x4 홈 화면 위젯</strong> — 폰 홈에도 같은 사진 액자</li>\n<li><strong>Wear OS 타일</strong> — 타일에서 사진을 빠르게 넘겨보기</li>\n<li><strong>스타일 커스터마이징</strong> — 폰트, 색상, 시간 위치, 가독성용 그라디언트 오버레이</li>\n</ul>\n",
       "updates": [
+        {
+          "version": "v10.0.0",
+          "date": "2026-12-15",
+          "label": null,
+          "items_html": "<ul>\n<li>앱 정보 화면에서 AI 도우미 <strong>wagco</strong>에게 앱 사용법을 물어볼 수 있습니다. 답과 함께 공식 도움말 출처를 보여 주고, 답을 찾지 못하면 도움말이나 문의하기로 안내합니다.</li>\n<li>친구 공유 사진이 종단간 암호화됩니다. 사진은 보내는 폰에서 암호화되어 서버에는 암호화된 사진만 저장되고, 받는 폰에서만 열립니다.</li>\n<li>친구 연결이 6자리 코드에서 연결 링크·QR로 바뀌었습니다. 예전 코드로 연결한 친구와는 <strong>다시 연결</strong>로 새 링크를 만들어 보안 연결로 다시 연결해 주세요.</li>\n<li>친구 연결 화면, 링크로 연결할 때의 확인 창, 연결 후 공유 화면에서 &quot;나와 친구만 볼 수 있다&quot;는 보호 안내를 그림과 함께 보여 줍니다. 연결 후 화면 맨 위의 <strong>종단간 암호화로 보호 중</strong>을 누르면 설명을 다시 볼 수 있습니다.</li>\n</ul>\n"
+        },
         {
           "version": "v9.7.1",
           "date": "2026-11-23",
@@ -981,8 +993,8 @@
           "items_html": "<ul>\n<li>2x2 / 4x4 모바일 홈 위젯</li>\n<li>Wear OS 타일 제공자</li>\n<li>포토 컴플리케이션</li>\n<li>ML Kit 얼굴 중심 자동 크롭</li>\n<li>Watch Face Format (WFF) 기반 워치페이스</li>\n</ul>\n"
         }
       ],
-      "latest_version": "v9.7.1",
-      "latest_update_date": "2026-11-23",
+      "latest_version": "v10.0.0",
+      "latest_update_date": "2026-12-15",
       "latest_update_label": null,
       "icon_url": "https://watch-go.com/202/icon.png",
       "play_version": "9.7.1",
@@ -991,9 +1003,9 @@
       "play_rating": 4.1,
       "play_rating_count": 85,
       "play_status": "ok",
-      "play_checked_at": "2026-12-15T22:49:18.742+09:00",
+      "play_checked_at": "2026-12-16T17:26:51.826+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-15T22:49:18.742+09:00"
+      "last_successful_fetch": "2026-12-16T17:26:51.826+09:00"
     },
     {
       "id": 203,
@@ -1070,9 +1082,9 @@
       "play_rating": 2.9,
       "play_rating_count": 60,
       "play_status": "ok",
-      "play_checked_at": "2026-12-15T22:49:18.742+09:00",
+      "play_checked_at": "2026-12-16T17:26:51.826+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-15T22:49:18.742+09:00"
+      "last_successful_fetch": "2026-12-16T17:26:51.826+09:00"
     },
     {
       "id": 204,
@@ -1298,9 +1310,9 @@
       "play_rating": 4.2,
       "play_rating_count": 98,
       "play_status": "ok",
-      "play_checked_at": "2026-12-15T22:49:18.742+09:00",
+      "play_checked_at": "2026-12-16T17:26:51.826+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-15T22:49:18.742+09:00"
+      "last_successful_fetch": "2026-12-16T17:26:51.826+09:00"
     },
     {
       "id": 205,
@@ -1478,9 +1490,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-15T22:49:18.742+09:00",
+      "play_checked_at": "2026-12-16T17:26:51.826+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-15T22:49:18.742+09:00"
+      "last_successful_fetch": "2026-12-16T17:26:51.826+09:00"
     },
     {
       "id": 206,
@@ -1564,9 +1576,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-15T22:49:18.742+09:00",
+      "play_checked_at": "2026-12-16T17:26:51.826+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-15T22:49:18.742+09:00"
+      "last_successful_fetch": "2026-12-16T17:26:51.826+09:00"
     },
     {
       "id": 207,
@@ -1661,9 +1673,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-15T22:49:18.742+09:00",
+      "play_checked_at": "2026-12-16T17:26:51.826+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-15T22:49:18.742+09:00"
+      "last_successful_fetch": "2026-12-16T17:26:51.826+09:00"
     },
     {
       "id": 208,
@@ -1787,9 +1799,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-15T22:49:18.742+09:00",
+      "play_checked_at": "2026-12-16T17:26:51.826+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-15T22:49:18.742+09:00"
+      "last_successful_fetch": "2026-12-16T17:26:51.826+09:00"
     }
   ]
 }
