@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-19T06:49:15.544+09:00",
+  "built_at": "2026-12-20T06:07:49.882+09:00",
   "stats": {
     "total": 24,
     "succeeded": 24,
@@ -106,9 +106,9 @@
       "play_rating": 3.7,
       "play_rating_count": 79,
       "play_status": "ok",
-      "play_checked_at": "2026-12-19T06:49:15.544+09:00",
+      "play_checked_at": "2026-12-20T06:07:49.882+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-19T06:49:15.544+09:00"
+      "last_successful_fetch": "2026-12-20T06:07:49.882+09:00"
     },
     {
       "id": 102,
@@ -156,9 +156,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-19T06:49:15.544+09:00",
+      "play_checked_at": "2026-12-20T06:07:49.882+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-19T06:49:15.544+09:00"
+      "last_successful_fetch": "2026-12-20T06:07:49.882+09:00"
     },
     {
       "id": 107,
@@ -193,9 +193,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-19T06:49:15.544+09:00",
+      "play_checked_at": "2026-12-20T06:07:49.882+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-19T06:49:15.544+09:00"
+      "last_successful_fetch": "2026-12-20T06:07:49.882+09:00"
     },
     {
       "id": 108,
@@ -230,9 +230,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-19T06:49:15.544+09:00",
+      "play_checked_at": "2026-12-20T06:07:49.882+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-19T06:49:15.544+09:00"
+      "last_successful_fetch": "2026-12-20T06:07:49.882+09:00"
     },
     {
       "id": 103,
@@ -268,9 +268,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-19T06:49:15.544+09:00",
+      "play_checked_at": "2026-12-20T06:07:49.882+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-19T06:49:15.544+09:00"
+      "last_successful_fetch": "2026-12-20T06:07:49.882+09:00"
     },
     {
       "id": 104,
@@ -312,9 +312,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-19T06:49:15.544+09:00",
+      "play_checked_at": "2026-12-20T06:07:49.882+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-19T06:49:15.544+09:00"
+      "last_successful_fetch": "2026-12-20T06:07:49.882+09:00"
     },
     {
       "id": 105,
@@ -356,9 +356,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-19T06:49:15.544+09:00",
+      "play_checked_at": "2026-12-20T06:07:49.882+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-19T06:49:15.544+09:00"
+      "last_successful_fetch": "2026-12-20T06:07:49.882+09:00"
     },
     {
       "id": 106,
@@ -394,9 +394,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-19T06:49:15.544+09:00",
+      "play_checked_at": "2026-12-20T06:07:49.882+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-19T06:49:15.544+09:00"
+      "last_successful_fetch": "2026-12-20T06:07:49.882+09:00"
     },
     {
       "id": 109,
@@ -426,9 +426,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-19T06:49:15.544+09:00",
+      "play_checked_at": "2026-12-20T06:07:49.882+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-19T06:49:15.544+09:00"
+      "last_successful_fetch": "2026-12-20T06:07:49.882+09:00"
     },
     {
       "id": 110,
@@ -458,9 +458,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-19T06:49:15.544+09:00",
+      "play_checked_at": "2026-12-20T06:07:49.882+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-19T06:49:15.544+09:00"
+      "last_successful_fetch": "2026-12-20T06:07:49.882+09:00"
     },
     {
       "id": 111,
@@ -490,9 +490,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-19T06:49:15.544+09:00",
+      "play_checked_at": "2026-12-20T06:07:49.882+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-19T06:49:15.544+09:00"
+      "last_successful_fetch": "2026-12-20T06:07:49.882+09:00"
     },
     {
       "id": 112,
@@ -517,14 +517,14 @@
       "latest_update_date": "2026-11-14",
       "latest_update_label": null,
       "play_version": "1.0.0",
-      "play_installs": "1+",
+      "play_installs": "5+",
       "play_updated": "2026-11-14",
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-19T06:49:15.544+09:00",
+      "play_checked_at": "2026-12-20T06:07:49.882+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-19T06:49:15.544+09:00"
+      "last_successful_fetch": "2026-12-20T06:07:49.882+09:00"
     },
     {
       "id": 113,
@@ -554,9 +554,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-19T06:49:15.544+09:00",
+      "play_checked_at": "2026-12-20T06:07:49.882+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-19T06:49:15.544+09:00"
+      "last_successful_fetch": "2026-12-20T06:07:49.882+09:00"
     },
     {
       "id": 114,
@@ -586,9 +586,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-19T06:49:15.544+09:00",
+      "play_checked_at": "2026-12-20T06:07:49.882+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-19T06:49:15.544+09:00"
+      "last_successful_fetch": "2026-12-20T06:07:49.882+09:00"
     },
     {
       "id": 115,
@@ -618,9 +618,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-19T06:49:15.544+09:00",
+      "play_checked_at": "2026-12-20T06:07:49.882+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-19T06:49:15.544+09:00"
+      "last_successful_fetch": "2026-12-20T06:07:49.882+09:00"
     },
     {
       "id": 200,
@@ -723,7 +723,7 @@
       "play_status": "parse_failed",
       "play_checked_at": "2026-12-15T22:49:18.742+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-19T06:49:15.544+09:00"
+      "last_successful_fetch": "2026-12-20T06:07:49.882+09:00"
     },
     {
       "id": 201,
@@ -901,15 +901,15 @@
       "latest_update_date": "2026-12-17",
       "latest_update_label": null,
       "icon_url": "https://watch-go.com/201/icon.png",
-      "play_version": "13.1.0",
+      "play_version": "13.2.0",
       "play_installs": "10K+",
-      "play_updated": "2026-11-02",
+      "play_updated": "2026-12-16",
       "play_rating": 3.7,
       "play_rating_count": 111,
       "play_status": "ok",
-      "play_checked_at": "2026-12-19T06:49:15.544+09:00",
+      "play_checked_at": "2026-12-20T06:07:49.882+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-19T06:49:15.544+09:00"
+      "last_successful_fetch": "2026-12-20T06:07:49.882+09:00"
     },
     {
       "id": 202,
@@ -1016,9 +1016,9 @@
       "play_rating": 4.1,
       "play_rating_count": 85,
       "play_status": "ok",
-      "play_checked_at": "2026-12-19T06:49:15.544+09:00",
+      "play_checked_at": "2026-12-20T06:07:49.882+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-19T06:49:15.544+09:00"
+      "last_successful_fetch": "2026-12-20T06:07:49.882+09:00"
     },
     {
       "id": 203,
@@ -1095,9 +1095,9 @@
       "play_rating": 2.9,
       "play_rating_count": 60,
       "play_status": "ok",
-      "play_checked_at": "2026-12-19T06:49:15.544+09:00",
+      "play_checked_at": "2026-12-20T06:07:49.882+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-19T06:49:15.544+09:00"
+      "last_successful_fetch": "2026-12-20T06:07:49.882+09:00"
     },
     {
       "id": 204,
@@ -1323,9 +1323,9 @@
       "play_rating": 4.2,
       "play_rating_count": 98,
       "play_status": "ok",
-      "play_checked_at": "2026-12-19T06:49:15.544+09:00",
+      "play_checked_at": "2026-12-20T06:07:49.882+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-19T06:49:15.544+09:00"
+      "last_successful_fetch": "2026-12-20T06:07:49.882+09:00"
     },
     {
       "id": 205,
@@ -1521,9 +1521,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-19T06:49:15.544+09:00",
+      "play_checked_at": "2026-12-20T06:07:49.882+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-19T06:49:15.544+09:00"
+      "last_successful_fetch": "2026-12-20T06:07:49.882+09:00"
     },
     {
       "id": 206,
@@ -1619,15 +1619,15 @@
       "latest_update_date": "2026-12-17",
       "latest_update_label": null,
       "icon_url": "https://watch-go.com/206/icon.png",
-      "play_version": null,
+      "play_version": "6.0.0",
       "play_installs": "10K+",
-      "play_updated": "2026-11-01",
+      "play_updated": "2026-12-16",
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-19T06:49:15.544+09:00",
+      "play_checked_at": "2026-12-20T06:07:49.882+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-19T06:49:15.544+09:00"
+      "last_successful_fetch": "2026-12-20T06:07:49.882+09:00"
     },
     {
       "id": 207,
@@ -1722,9 +1722,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-19T06:49:15.544+09:00",
+      "play_checked_at": "2026-12-20T06:07:49.882+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-19T06:49:15.544+09:00"
+      "last_successful_fetch": "2026-12-20T06:07:49.882+09:00"
     },
     {
       "id": 208,
@@ -1854,9 +1854,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-19T06:49:15.544+09:00",
+      "play_checked_at": "2026-12-20T06:07:49.882+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-19T06:49:15.544+09:00"
+      "last_successful_fetch": "2026-12-20T06:07:49.882+09:00"
     }
   ]
 }
