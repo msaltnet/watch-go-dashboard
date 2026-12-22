@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-22T09:20:45.941+09:00",
+  "built_at": "2026-12-23T07:55:06.037+09:00",
   "stats": {
     "total": 24,
     "succeeded": 24,
@@ -112,9 +112,9 @@
       "play_rating": 3.7,
       "play_rating_count": 81,
       "play_status": "ok",
-      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
+      "play_checked_at": "2026-12-23T07:55:06.037+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
+      "last_successful_fetch": "2026-12-23T07:55:06.037+09:00"
     },
     {
       "id": 102,
@@ -162,9 +162,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
+      "play_checked_at": "2026-12-23T07:55:06.037+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
+      "last_successful_fetch": "2026-12-23T07:55:06.037+09:00"
     },
     {
       "id": 107,
@@ -199,9 +199,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
+      "play_checked_at": "2026-12-23T07:55:06.037+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
+      "last_successful_fetch": "2026-12-23T07:55:06.037+09:00"
     },
     {
       "id": 108,
@@ -236,9 +236,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
+      "play_checked_at": "2026-12-23T07:55:06.037+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
+      "last_successful_fetch": "2026-12-23T07:55:06.037+09:00"
     },
     {
       "id": 103,
@@ -274,9 +274,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
+      "play_checked_at": "2026-12-23T07:55:06.037+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
+      "last_successful_fetch": "2026-12-23T07:55:06.037+09:00"
     },
     {
       "id": 104,
@@ -318,9 +318,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
+      "play_checked_at": "2026-12-23T07:55:06.037+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
+      "last_successful_fetch": "2026-12-23T07:55:06.037+09:00"
     },
     {
       "id": 105,
@@ -362,9 +362,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
+      "play_checked_at": "2026-12-23T07:55:06.037+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
+      "last_successful_fetch": "2026-12-23T07:55:06.037+09:00"
     },
     {
       "id": 106,
@@ -400,9 +400,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
+      "play_checked_at": "2026-12-23T07:55:06.037+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
+      "last_successful_fetch": "2026-12-23T07:55:06.037+09:00"
     },
     {
       "id": 109,
@@ -432,9 +432,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
+      "play_checked_at": "2026-12-23T07:55:06.037+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
+      "last_successful_fetch": "2026-12-23T07:55:06.037+09:00"
     },
     {
       "id": 110,
@@ -464,9 +464,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
+      "play_checked_at": "2026-12-23T07:55:06.037+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
+      "last_successful_fetch": "2026-12-23T07:55:06.037+09:00"
     },
     {
       "id": 111,
@@ -496,9 +496,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
+      "play_checked_at": "2026-12-23T07:55:06.037+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
+      "last_successful_fetch": "2026-12-23T07:55:06.037+09:00"
     },
     {
       "id": 112,
@@ -528,9 +528,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
+      "play_checked_at": "2026-12-23T07:55:06.037+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
+      "last_successful_fetch": "2026-12-23T07:55:06.037+09:00"
     },
     {
       "id": 113,
@@ -560,9 +560,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
+      "play_checked_at": "2026-12-23T07:55:06.037+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
+      "last_successful_fetch": "2026-12-23T07:55:06.037+09:00"
     },
     {
       "id": 114,
@@ -592,9 +592,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
+      "play_checked_at": "2026-12-23T07:55:06.037+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
+      "last_successful_fetch": "2026-12-23T07:55:06.037+09:00"
     },
     {
       "id": 115,
@@ -624,9 +624,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
+      "play_checked_at": "2026-12-23T07:55:06.037+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
+      "last_successful_fetch": "2026-12-23T07:55:06.037+09:00"
     },
     {
       "id": 200,
@@ -729,7 +729,7 @@
       "play_status": "parse_failed",
       "play_checked_at": "2026-12-15T22:49:18.742+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
+      "last_successful_fetch": "2026-12-23T07:55:06.037+09:00"
     },
     {
       "id": 201,
@@ -913,9 +913,9 @@
       "play_rating": 3.7,
       "play_rating_count": 111,
       "play_status": "ok",
-      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
+      "play_checked_at": "2026-12-23T07:55:06.037+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
+      "last_successful_fetch": "2026-12-23T07:55:06.037+09:00"
     },
     {
       "id": 202,
@@ -1022,9 +1022,9 @@
       "play_rating": 4.1,
       "play_rating_count": 85,
       "play_status": "ok",
-      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
+      "play_checked_at": "2026-12-23T07:55:06.037+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
+      "last_successful_fetch": "2026-12-23T07:55:06.037+09:00"
     },
     {
       "id": 203,
@@ -1107,9 +1107,9 @@
       "play_rating": 2.9,
       "play_rating_count": 61,
       "play_status": "ok",
-      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
+      "play_checked_at": "2026-12-23T07:55:06.037+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
+      "last_successful_fetch": "2026-12-23T07:55:06.037+09:00"
     },
     {
       "id": 204,
@@ -1335,9 +1335,9 @@
       "play_rating": 4.2,
       "play_rating_count": 98,
       "play_status": "ok",
-      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
+      "play_checked_at": "2026-12-23T07:55:06.037+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
+      "last_successful_fetch": "2026-12-23T07:55:06.037+09:00"
     },
     {
       "id": 205,
@@ -1539,9 +1539,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
+      "play_checked_at": "2026-12-23T07:55:06.037+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
+      "last_successful_fetch": "2026-12-23T07:55:06.037+09:00"
     },
     {
       "id": 206,
@@ -1643,9 +1643,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
+      "play_checked_at": "2026-12-23T07:55:06.037+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
+      "last_successful_fetch": "2026-12-23T07:55:06.037+09:00"
     },
     {
       "id": 207,
@@ -1740,9 +1740,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
+      "play_checked_at": "2026-12-23T07:55:06.037+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
+      "last_successful_fetch": "2026-12-23T07:55:06.037+09:00"
     },
     {
       "id": 208,
@@ -1878,9 +1878,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
+      "play_checked_at": "2026-12-23T07:55:06.037+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
+      "last_successful_fetch": "2026-12-23T07:55:06.037+09:00"
     }
   ]
 }
