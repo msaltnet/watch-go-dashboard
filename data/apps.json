@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-21T06:24:38.325+09:00",
+  "built_at": "2026-12-22T09:20:45.941+09:00",
   "stats": {
     "total": 24,
     "succeeded": 24,
@@ -110,11 +110,11 @@
       "play_installs": "10K+",
       "play_updated": "2026-11-23",
       "play_rating": 3.7,
-      "play_rating_count": 79,
+      "play_rating_count": 81,
       "play_status": "ok",
-      "play_checked_at": "2026-12-21T06:24:38.325+09:00",
+      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-21T06:24:38.325+09:00"
+      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
     },
     {
       "id": 102,
@@ -162,9 +162,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-21T06:24:38.325+09:00",
+      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-21T06:24:38.325+09:00"
+      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
     },
     {
       "id": 107,
@@ -199,9 +199,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-21T06:24:38.325+09:00",
+      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-21T06:24:38.325+09:00"
+      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
     },
     {
       "id": 108,
@@ -236,9 +236,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-21T06:24:38.325+09:00",
+      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-21T06:24:38.325+09:00"
+      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
     },
     {
       "id": 103,
@@ -274,9 +274,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-21T06:24:38.325+09:00",
+      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-21T06:24:38.325+09:00"
+      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
     },
     {
       "id": 104,
@@ -318,9 +318,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-21T06:24:38.325+09:00",
+      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-21T06:24:38.325+09:00"
+      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
     },
     {
       "id": 105,
@@ -362,9 +362,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-21T06:24:38.325+09:00",
+      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-21T06:24:38.325+09:00"
+      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
     },
     {
       "id": 106,
@@ -400,9 +400,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-21T06:24:38.325+09:00",
+      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-21T06:24:38.325+09:00"
+      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
     },
     {
       "id": 109,
@@ -432,9 +432,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-21T06:24:38.325+09:00",
+      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-21T06:24:38.325+09:00"
+      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
     },
     {
       "id": 110,
@@ -464,9 +464,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-21T06:24:38.325+09:00",
+      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-21T06:24:38.325+09:00"
+      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
     },
     {
       "id": 111,
@@ -496,9 +496,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-21T06:24:38.325+09:00",
+      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-21T06:24:38.325+09:00"
+      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
     },
     {
       "id": 112,
@@ -528,9 +528,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-21T06:24:38.325+09:00",
+      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-21T06:24:38.325+09:00"
+      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
     },
     {
       "id": 113,
@@ -556,13 +556,13 @@
       "latest_update_label": null,
       "play_version": "1.0.0",
       "play_installs": "1+",
-      "play_updated": "2026-11-14",
+      "play_updated": "2026-11-13",
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-21T06:24:38.325+09:00",
+      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-21T06:24:38.325+09:00"
+      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
     },
     {
       "id": 114,
@@ -592,9 +592,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-21T06:24:38.325+09:00",
+      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-21T06:24:38.325+09:00"
+      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
     },
     {
       "id": 115,
@@ -624,9 +624,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-21T06:24:38.325+09:00",
+      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-21T06:24:38.325+09:00"
+      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
     },
     {
       "id": 200,
@@ -729,7 +729,7 @@
       "play_status": "parse_failed",
       "play_checked_at": "2026-12-15T22:49:18.742+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-21T06:24:38.325+09:00"
+      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
     },
     {
       "id": 201,
@@ -913,9 +913,9 @@
       "play_rating": 3.7,
       "play_rating_count": 111,
       "play_status": "ok",
-      "play_checked_at": "2026-12-21T06:24:38.325+09:00",
+      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-21T06:24:38.325+09:00"
+      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
     },
     {
       "id": 202,
@@ -1022,9 +1022,9 @@
       "play_rating": 4.1,
       "play_rating_count": 85,
       "play_status": "ok",
-      "play_checked_at": "2026-12-21T06:24:38.325+09:00",
+      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-21T06:24:38.325+09:00"
+      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
     },
     {
       "id": 203,
@@ -1036,6 +1036,12 @@
       "branch": "master",
       "overview_html": "<h1>Crypto Watch — Overview</h1>\n<p>Android 모바일과 Wear OS에서 암호화폐 시세를 확인하는 앱이다. 폰 앱에서 거래소와 코인 목록을 정하면 같은 구성이 워치 앱·Wear OS 타일·워치페이스 컴플리케이션과 폰 홈 화면 위젯에 쓰인다. 거래소 공개 시세 API만 사용하며 로그인·API 키·주문 기능은 없다. 앱을 열지 않고 홈 화면과 손목에서 가격과 흐름을 짧게 확인하려는 사용자를 대상으로 한다.</p>\n<h2>주요 기능</h2>\n<ul>\n<li><strong>코인 목록</strong> — 목록당 코인 3개, 목록 1~10개(최대 30개 코인). 폰 설정 화면에서 목록을 추가·삭제하고 슬롯마다 거래소와 코인을 고른다.</li>\n<li><strong>다중 거래소</strong> — Binance, Upbit, Bybit, OKX, Bitget. 24시간 등락률은 Binance·Upbit·Bybit만 표시한다.</li>\n<li><strong>홈 화면 위젯</strong> — <code>크립토 타일</code>(첫 목록의 코인 최대 3개, 가격·등락률)과 <code>크립토 차트</code>(첫 코인의 라인 차트 + MA5/MA10/MA20 이동평균선).</li>\n<li><strong>워치 앱</strong> — 등록한 코인을 위아래로 넘겨 보는 라인 차트(MA5/MA10/MA20), 지점을 눌러 가격 확인, 공포·탐욕 지수 색 테두리.</li>\n<li><strong>Wear OS 타일</strong> — 목록 하나를 한 페이지로 보여 주고 ◀/▶로 페이지를 넘긴다. 코인을 누르면 워치 앱 차트가 열린다.</li>\n<li><strong>워치페이스 컴플리케이션</strong> — 큰 이미지(<code>LARGE_IMAGE</code>) 슬롯용 <code>Crypto Watch 시세</code>(타일의 현재 페이지 코인)와 <code>Crypto Watch 차트</code>(워치 앱에서 마지막으로 본 코인의 차트). 갱신 주기 300초.</li>\n<li><strong>차트 캔들 간격</strong> — 1m, 5m, 15m, 30m, 1H, 4H, 1D. 고르지 않으면 5m을 쓴다.</li>\n<li><strong>공포·탐욕 지수</strong> — alternative.me 지수를 워치 앱·타일·설정 미리보기에 색으로 표시한다. 기본 켜짐.</li>\n<li><strong>진입가 (v10.5.0)</strong> — 거래소·코인 쌍별 진입가를 차트에 점선으로 그리고, 선택적으로 <code>+x.xx%</code> 수익률 라벨을 표시한다(기본 켜짐).</li>\n<li><strong>설정 동기화 상태</strong> — 폰 설정 화면에서 워치별 전송 대기·전송 중·적용 완료·실패·적용 확인 불가 상태를 표시한다.</li>\n<li><strong>오프라인 복구</strong> — 조회에 실패하면 마지막 정상 가격·차트를 유지하고 실패를 표시한다.</li>\n<li><strong>수익화</strong> — 폰 앱 하단 배너 광고, 설정 진입 시 전면광고(설치 후 12시간 유예, 12시간 간격), 광고 제거 인앱 상품(<code>premium</code>). 전면광고는 v10.5.0 이후 기본 브랜치에서 <code>Constants.INTERSTITIAL_ADS_ENABLED = false</code>로 중단돼 있다(미출시).</li>\n</ul>\n",
       "updates": [
+        {
+          "version": "v11.0.0",
+          "date": "2026-12-21",
+          "label": null,
+          "items_html": "<ul>\n<li><strong>차트 컴플리케이션 가격 표시</strong> — 폰 설정 &gt; 일반의 &quot;차트 컴플리케이션 가격 표시&quot;에서 위나 아래를 고르면 워치 차트 컴플리케이션에 심볼과 마지막 가격이 표시됩니다(기본값 끔).</li>\n<li><strong>AI 도우미 wagco</strong> — 정보 화면에서 앱 사용법을 AI 도우미에게 물어볼 수 있습니다. 설치한 버전의 공식 도움말로 답하고 출처를 함께 보여 줍니다.</li>\n<li>정보 화면에 워치 앱 버전이 &#39;확인되지 않음&#39;으로 표시되던 문제를 수정했습니다.</li>\n<li>워치 차트 컴플리케이션의 가로 격자선을 없애고 워치 화면 해상도에 맞춰 더 선명하게 그립니다. 조회 실패 안내 문구가 시간과 겹치거나 잘리지 않도록 위치를 옮겼습니다.</li>\n<li>설정 화면의 워치 미리보기에서 업비트 코인 차트가 표시되지 않던 문제를 고쳤습니다.</li>\n</ul>\n"
+        },
         {
           "version": "v10.5.0",
           "date": "2026-11-12",
@@ -1091,8 +1097,8 @@
           "items_html": "<ul>\n<li>세부 변경 내용 정보 없음</li>\n</ul>\n"
         }
       ],
-      "latest_version": "v10.5.0",
-      "latest_update_date": "2026-11-12",
+      "latest_version": "v11.0.0",
+      "latest_update_date": "2026-12-21",
       "latest_update_label": null,
       "icon_url": "https://watch-go.com/203/icon.jpg",
       "play_version": "10.5.0",
@@ -1101,9 +1107,9 @@
       "play_rating": 2.9,
       "play_rating_count": 61,
       "play_status": "ok",
-      "play_checked_at": "2026-12-21T06:24:38.325+09:00",
+      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-21T06:24:38.325+09:00"
+      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
     },
     {
       "id": 204,
@@ -1329,9 +1335,9 @@
       "play_rating": 4.2,
       "play_rating_count": 98,
       "play_status": "ok",
-      "play_checked_at": "2026-12-21T06:24:38.325+09:00",
+      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-21T06:24:38.325+09:00"
+      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
     },
     {
       "id": 205,
@@ -1533,9 +1539,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-21T06:24:38.325+09:00",
+      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-21T06:24:38.325+09:00"
+      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
     },
     {
       "id": 206,
@@ -1637,9 +1643,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-21T06:24:38.325+09:00",
+      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-21T06:24:38.325+09:00"
+      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
     },
     {
       "id": 207,
@@ -1734,9 +1740,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-21T06:24:38.325+09:00",
+      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-21T06:24:38.325+09:00"
+      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
     },
     {
       "id": 208,
@@ -1872,9 +1878,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-21T06:24:38.325+09:00",
+      "play_checked_at": "2026-12-22T09:20:45.941+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-21T06:24:38.325+09:00"
+      "last_successful_fetch": "2026-12-22T09:20:45.941+09:00"
     }
   ]
 }
