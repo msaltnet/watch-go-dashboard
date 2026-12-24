@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-24T07:46:39.190+09:00",
+  "built_at": "2026-12-25T07:42:36.044+09:00",
   "stats": {
     "total": 24,
     "succeeded": 24,
@@ -110,11 +110,11 @@
       "play_installs": "10K+",
       "play_updated": "2026-12-20",
       "play_rating": 3.7,
-      "play_rating_count": 81,
+      "play_rating_count": 80,
       "play_status": "ok",
-      "play_checked_at": "2026-12-24T07:46:39.190+09:00",
+      "play_checked_at": "2026-12-25T07:42:36.044+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-24T07:46:39.190+09:00"
+      "last_successful_fetch": "2026-12-25T07:42:36.044+09:00"
     },
     {
       "id": 102,
@@ -162,9 +162,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-24T07:46:39.190+09:00",
+      "play_checked_at": "2026-12-25T07:42:36.044+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-24T07:46:39.190+09:00"
+      "last_successful_fetch": "2026-12-25T07:42:36.044+09:00"
     },
     {
       "id": 107,
@@ -199,9 +199,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-24T07:46:39.190+09:00",
+      "play_checked_at": "2026-12-25T07:42:36.044+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-24T07:46:39.190+09:00"
+      "last_successful_fetch": "2026-12-25T07:42:36.044+09:00"
     },
     {
       "id": 108,
@@ -236,9 +236,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-24T07:46:39.190+09:00",
+      "play_checked_at": "2026-12-25T07:42:36.044+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-24T07:46:39.190+09:00"
+      "last_successful_fetch": "2026-12-25T07:42:36.044+09:00"
     },
     {
       "id": 103,
@@ -274,9 +274,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-24T07:46:39.190+09:00",
+      "play_checked_at": "2026-12-25T07:42:36.044+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-24T07:46:39.190+09:00"
+      "last_successful_fetch": "2026-12-25T07:42:36.044+09:00"
     },
     {
       "id": 104,
@@ -318,9 +318,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-24T07:46:39.190+09:00",
+      "play_checked_at": "2026-12-25T07:42:36.044+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-24T07:46:39.190+09:00"
+      "last_successful_fetch": "2026-12-25T07:42:36.044+09:00"
     },
     {
       "id": 105,
@@ -362,9 +362,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-24T07:46:39.190+09:00",
+      "play_checked_at": "2026-12-25T07:42:36.044+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-24T07:46:39.190+09:00"
+      "last_successful_fetch": "2026-12-25T07:42:36.044+09:00"
     },
     {
       "id": 106,
@@ -400,9 +400,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-24T07:46:39.190+09:00",
+      "play_checked_at": "2026-12-25T07:42:36.044+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-24T07:46:39.190+09:00"
+      "last_successful_fetch": "2026-12-25T07:42:36.044+09:00"
     },
     {
       "id": 109,
@@ -432,9 +432,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-24T07:46:39.190+09:00",
+      "play_checked_at": "2026-12-25T07:42:36.044+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-24T07:46:39.190+09:00"
+      "last_successful_fetch": "2026-12-25T07:42:36.044+09:00"
     },
     {
       "id": 110,
@@ -464,9 +464,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-24T07:46:39.190+09:00",
+      "play_checked_at": "2026-12-25T07:42:36.044+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-24T07:46:39.190+09:00"
+      "last_successful_fetch": "2026-12-25T07:42:36.044+09:00"
     },
     {
       "id": 111,
@@ -496,9 +496,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-24T07:46:39.190+09:00",
+      "play_checked_at": "2026-12-25T07:42:36.044+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-24T07:46:39.190+09:00"
+      "last_successful_fetch": "2026-12-25T07:42:36.044+09:00"
     },
     {
       "id": 112,
@@ -528,9 +528,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-24T07:46:39.190+09:00",
+      "play_checked_at": "2026-12-25T07:42:36.044+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-24T07:46:39.190+09:00"
+      "last_successful_fetch": "2026-12-25T07:42:36.044+09:00"
     },
     {
       "id": 113,
@@ -555,14 +555,14 @@
       "latest_update_date": "2026-11-14",
       "latest_update_label": null,
       "play_version": "1.0.0",
-      "play_installs": "1+",
+      "play_installs": "5+",
       "play_updated": "2026-11-14",
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-24T07:46:39.190+09:00",
+      "play_checked_at": "2026-12-25T07:42:36.044+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-24T07:46:39.190+09:00"
+      "last_successful_fetch": "2026-12-25T07:42:36.044+09:00"
     },
     {
       "id": 114,
@@ -592,9 +592,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-24T07:46:39.190+09:00",
+      "play_checked_at": "2026-12-25T07:42:36.044+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-24T07:46:39.190+09:00"
+      "last_successful_fetch": "2026-12-25T07:42:36.044+09:00"
     },
     {
       "id": 115,
@@ -624,9 +624,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-24T07:46:39.190+09:00",
+      "play_checked_at": "2026-12-25T07:42:36.044+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-24T07:46:39.190+09:00"
+      "last_successful_fetch": "2026-12-25T07:42:36.044+09:00"
     },
     {
       "id": 200,
@@ -636,7 +636,7 @@
       "landing": "https://watch-go.com/200",
       "repo": "msaltnet/double-check-pro",
       "branch": "master",
-      "overview_html": "<h1>Double Check — Overview</h1>\n<p>Android 모바일 앱과 Wear OS 워치 앱을 함께 제공하는 재사용 가능한 체크리스트 앱이다. 완료 후 항목이 사라지는 일반 투두와 달리, 리셋(한국어 화면에서는 <code>초기화</code>) 한 번으로 체크만 풀고 같은 리스트를 반복해서 쓰도록 설계했다. 장보기, 여행 짐, 일상 루틴처럼 주기적으로 반복되는 체크 작업이 대상이다. 리스트 내용은 기기 안에 저장되며 로그인 없이 쓸 수 있다.</p>\n<h2>주요 기능</h2>\n<p>괄호에는 해당 기능을 처음 지원한 버전을 표시한다. 표시가 없는 기능은 도입 버전 기록이 없다.</p>\n<ul>\n<li><strong>재사용 체크리스트</strong> — 수동 리셋으로 모든 항목을 미체크 상태로 되돌려 반복 사용. 모두 체크하면 항목 아래에 리셋 버튼이 나타남(v10.2.0)</li>\n<li><strong>리스트 편집</strong> — 제목, 카테고리 6종(할 일·루틴·쇼핑·계획·여행·기타), 배경 색상 5종(기본·파랑·초록·테라코타·보라), 항목 추가·삭제, 드래그 순서 변경(v8.0.0), 항목 정렬 4종(v8.0.0), 리스트 복제·검색·목록 고정(핀)</li>\n<li><strong>반복 자동 리셋 (v9.0.0)</strong> — 요일 선택과 30분 단위 시각. 폰·Wear 각각 다음 일정 하나를 비정확 예약하고 폰·위젯·Wear·Tile 접근 시 누락 일정을 보정. 공유 모드의 같은 일정은 공통 회차로 수렴</li>\n<li><strong>리셋 기록 (v10.0.0)</strong> — 체크·해제가 있었던 회차를 리셋할 때 종료 일시와 완료 수/전체 수를 리스트당 최근 100개까지 보관. JSON 백업(schemaVersion 2)에 포함</li>\n<li><strong>체크 알림 (v10.0.0)</strong> — 휴대폰 리스트당 반복 알림 하나, 10분 단위 시각·요일·미완료 조건. Wear는 시스템 미러링만 사용</li>\n<li><strong>실행 취소 (v9.0.0)</strong> — 모바일에서 수동 리셋·편집 중 항목 삭제·휴지통 이동 직후 한 번 되돌림</li>\n<li><strong>Wear OS 앱</strong> — 워치에서 항목 체크, 목록 카드 길게 눌러 고정, 제목 길게 눌러 체크 초기화, 동기화 재시작. 리스트 내용은 모바일 → 워치 단방향 공유, 저장 완료 응답 기반의 기기별 동기화 상태와 다시 시도</li>\n<li><strong>선택적 체크 공유 (v9.0.0)</strong> — 기본 꺼짐, 앱 전체 설정. 오프라인 인과 병합·리셋 회차·기기별 저장 확인</li>\n<li><strong>Wear 타일</strong> — 최근 목록 타일(v8.5.0, 고정·최근 방문 순 2~4개), 체크리스트 진행 상태 타일(v10.0.0, 타일마다 리스트 지정, 완료 수/전체 수와 남은 수)</li>\n<li><strong>워치페이스 컴플리케이션 (v10.2.0)</strong> — 슬롯마다 리스트를 골라 완료 수/전체 수 표시. 제목은 표시하지 않음</li>\n<li><strong>홈 화면 위젯 (v7.0.0)</strong> — 화살표로 리스트를 바꿔 가며 항목 체크·리셋</li>\n<li><strong>URL 공유</strong> — 리스트를 <code>https://watch-go.com/double-check?k=…</code> 링크로 업로드·공유하고, 링크 또는 키 입력(<code>가져오기</code>)으로 가져오기</li>\n<li><strong>탐색 게시판(Explore)</strong> — 공개 리스트를 카테고리별로 조회·다운로드·신고(로그인 불필요). 업로드·좋아요·본인 게시물 삭제는 Google 로그인 필요</li>\n<li><strong>휴지통</strong> — 삭제한 리스트 복원·영구 삭제</li>\n<li><strong>데이터 백업 (v8.5.0)</strong> — 전체 리스트·설정·리셋 기록을 JSON 파일로 저장하고 병합 또는 전체 교체로 복원</li>\n<li><strong>정보 화면</strong> — 앱 내 의견 보내기(v10.5.0), AI 도우미 wagco(v10.5.0), 프리미엄(광고 제거) 구매, 광고 개인정보 설정</li>\n</ul>\n",
+      "overview_html": "<h1>Double Check — Overview</h1>\n<p>Android 모바일 앱과 Wear OS 워치 앱을 함께 제공하는 재사용 가능한 체크리스트 앱이다. 완료 후 항목이 사라지는 일반 투두와 달리, 리셋(한국어 화면에서는 <code>초기화</code>) 한 번으로 체크만 풀고 같은 리스트를 반복해서 쓰도록 설계했다. 장보기, 여행 짐, 일상 루틴처럼 주기적으로 반복되는 체크 작업이 대상이다. 리스트 내용은 기기 안에 저장되며 로그인 없이 쓸 수 있다.</p>\n<h2>주요 기능</h2>\n<p>괄호에는 해당 기능을 처음 지원한 버전을 표시한다. 표시가 없는 기능은 도입 버전 기록이 없다.</p>\n<ul>\n<li><strong>재사용 체크리스트</strong> — 수동 리셋으로 모든 항목을 미체크 상태로 되돌려 반복 사용. 모두 체크하면 항목 아래에 리셋 버튼이 나타남(v10.2.0)</li>\n<li><strong>리스트 편집</strong> — 제목, 카테고리 6종(할 일·루틴·쇼핑·계획·여행·기타), 배경 색상 5종(기본·파랑·초록·테라코타·보라), 항목 추가·삭제, 드래그 순서 변경(v8.0.0), 항목 정렬 4종(v8.0.0), 리스트 복제·검색·목록 고정(핀)</li>\n<li><strong>반복 자동 리셋 (v9.0.0)</strong> — 요일 선택과 30분 단위 시각. 폰·Wear 각각 다음 일정 하나를 비정확 예약하고 폰·위젯·Wear·Tile 접근 시 누락 일정을 보정. 공유 모드의 같은 일정은 공통 회차로 수렴</li>\n<li><strong>리셋 기록 (v10.0.0)</strong> — 체크·해제가 있었던 회차를 리셋할 때 종료 일시와 완료 수/전체 수를 리스트당 최근 100개까지 보관. JSON 백업(schemaVersion 2)에 포함</li>\n<li><strong>체크 알림 (v10.0.0)</strong> — 휴대폰 리스트당 반복 알림 하나, 10분 단위 시각·요일·미완료 조건. Wear는 시스템 미러링만 사용</li>\n<li><strong>실행 취소 (v9.0.0)</strong> — 모바일에서 수동 리셋·편집 중 항목 삭제·휴지통 이동 직후 한 번 되돌림</li>\n<li><strong>Wear OS 앱</strong> — 워치에서 항목 체크, 목록 카드 길게 눌러 고정, 제목 길게 눌러 체크 초기화, 동기화 재시작. 리스트 내용은 모바일 → 워치 단방향 공유, 저장 완료 응답 기반의 기기별 동기화 상태와 다시 시도</li>\n<li><strong>선택적 체크 공유 (v9.0.0)</strong> — 기본 꺼짐, 앱 전체 설정. 오프라인 인과 병합·리셋 회차·기기별 저장 확인</li>\n<li><strong>Wear 타일</strong> — 최근 목록 타일(v8.5.0, 고정·최근 방문 순 2~4개), 체크리스트 진행 상태 타일(v10.0.0, 타일마다 리스트 지정, 완료 수/전체 수와 남은 수)</li>\n<li><strong>워치페이스 컴플리케이션 (v10.2.0)</strong> — 슬롯마다 리스트를 골라 완료 수/전체 수 표시. 제목은 표시하지 않음</li>\n<li><strong>홈 화면 위젯 (v7.0.0)</strong> — 화살표로 리스트를 바꿔 가며 항목 체크·리셋</li>\n<li><strong>URL 공유</strong> — 리스트를 <code>https://watch-go.com/double-check?k=…</code> 링크로 업로드·공유하고, 링크를 열거나 <code>가져오기</code>에 붙여넣어 미리본 뒤 전체 또는 고른 항목만 추가</li>\n<li><strong>탐색 게시판(Explore)</strong> — 추천 템플릿 검색(제목·별칭·상황·항목), 공개 리스트를 카테고리별로 조회·미리보기·신고(로그인 불필요). 공개·좋아요·게시 중단·웹 검색 표시 신청은 Google 로그인 필요</li>\n<li><strong>휴지통</strong> — 삭제한 리스트 복원·영구 삭제</li>\n<li><strong>데이터 백업 (v8.5.0)</strong> — 전체 리스트·설정·리셋 기록을 JSON 파일로 저장하고 병합 또는 전체 교체로 복원</li>\n<li><strong>정보 화면</strong> — 앱 내 의견 보내기(v10.5.0), AI 도우미 wagco(v10.5.0), 프리미엄(광고 제거) 구매, 광고 개인정보 설정</li>\n</ul>\n",
       "updates": [
         {
           "version": "v10.5.0",
@@ -729,7 +729,7 @@
       "play_status": "parse_failed",
       "play_checked_at": "2026-12-15T22:49:18.742+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-24T07:46:39.190+09:00"
+      "last_successful_fetch": "2026-12-25T07:42:36.044+09:00"
     },
     {
       "id": 201,
@@ -913,9 +913,9 @@
       "play_rating": 3.7,
       "play_rating_count": 111,
       "play_status": "ok",
-      "play_checked_at": "2026-12-24T07:46:39.190+09:00",
+      "play_checked_at": "2026-12-25T07:42:36.044+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-24T07:46:39.190+09:00"
+      "last_successful_fetch": "2026-12-25T07:42:36.044+09:00"
     },
     {
       "id": 202,
@@ -1022,9 +1022,9 @@
       "play_rating": 4.1,
       "play_rating_count": 85,
       "play_status": "ok",
-      "play_checked_at": "2026-12-24T07:46:39.190+09:00",
+      "play_checked_at": "2026-12-25T07:42:36.044+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-24T07:46:39.190+09:00"
+      "last_successful_fetch": "2026-12-25T07:42:36.044+09:00"
     },
     {
       "id": 203,
@@ -1107,9 +1107,9 @@
       "play_rating": 2.9,
       "play_rating_count": 61,
       "play_status": "ok",
-      "play_checked_at": "2026-12-24T07:46:39.190+09:00",
+      "play_checked_at": "2026-12-25T07:42:36.044+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-24T07:46:39.190+09:00"
+      "last_successful_fetch": "2026-12-25T07:42:36.044+09:00"
     },
     {
       "id": 204,
@@ -1335,9 +1335,9 @@
       "play_rating": 4.2,
       "play_rating_count": 98,
       "play_status": "ok",
-      "play_checked_at": "2026-12-24T07:46:39.190+09:00",
+      "play_checked_at": "2026-12-25T07:42:36.044+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-24T07:46:39.190+09:00"
+      "last_successful_fetch": "2026-12-25T07:42:36.044+09:00"
     },
     {
       "id": 205,
@@ -1346,7 +1346,7 @@
       "package": "com.watch_go.pomodoro",
       "landing": "https://watch-go.com/205",
       "repo": "msaltnet/watch-pomodoro-timer",
-      "overview_html": "<h1>Watch Pomodoro Timer — Overview</h1>\n<p>Android 휴대폰 앱과 Wear OS 워치 앱으로 구성된 포모도로 타이머다. 집중·짧은 휴식·긴 휴식을 세션 단위로 반복하며, 휴대폰과 워치는 각자 독립적으로 타이머를 실행한다. 루틴·라벨·공통 설정은 휴대폰이 정본으로 관리해 워치에 전달하고, 워치에서 완료한 기록은 휴대폰으로 모아 통계로 보여 준다. 실행 중인 카운트다운 하나를 두 기기가 함께 보여 주는 구조는 아니다.</p>\n<p>제품 지원·배포 범위는 Android 휴대폰과 Wear OS다. 저장소의 <code>ios/</code>는 현재 빌드·배포하지 않는 보관용 프로젝트다.</p>\n<h2>주요 기능</h2>\n<ul>\n<li><strong>포모도로 타이머</strong> — 작업 → 휴식을 세션 수만큼 반복하고 마지막 세션 뒤 긴 휴식. 작업 1<del>60분, 휴식 1</del>30분, 긴 휴식 5<del>60분, 세션 수 1</del>8 (기본 25/5/15분, 4세션).</li>\n<li><strong>루틴</strong> — 편집 가능한 기본 루틴 + 이름을 붙인 루틴 최대 5개(이름 1~30자). 홈과 설정 상단의 같은 선택기에서 선택·추가·이름 변경·삭제. 선택만으로 타이머를 시작하지 않으며, 실행·일시정지 중인 타이머는 시작 당시 값을 유지한다. 선택한 루틴의 이름과 네 값을 워치에 전달하고 워치에는 루틴 선택 화면이 없다.</li>\n<li><strong>5분 연장과 집중 완료 후 선택</strong> — 실행 중 집중에 5분씩 추가. 자동 재시작이 꺼져 있으면 집중 만료 후 <code>5분 연장</code>·<code>휴식 시작</code>·<code>다음 집중</code> 중에서 고른다(휴대폰·워치 공통).</li>\n<li><strong>집중 라벨</strong> — 1~30자 라벨 최대 20개. 작업 세션에 하나의 라벨을 기록하고 워치에도 라벨 목록을 전달한다.</li>\n<li><strong>기록과 통계</strong> — 오늘의 집중, 최고 기록, 이번 주, 연속 기록, 주간 집중(이번 주·지난주 선 그래프), 집중 패턴(시간대별 분포와 유형), 집중 캘린더. 날짜별·전체 삭제. 워치를 쓰면 기록 화면 위쪽에 워치 연결 상태·마지막 동기화 시각과 수동 동기화 버튼을 보여 준다.</li>\n<li><strong>휴대폰 홈 화면 위젯</strong> — 크기 조절 가능한 위젯 하나. 현재 단계·세션·남은 시간을 표시하고 시작/일시정지 버튼을 제공한다.</li>\n<li><strong>Wear OS 타일</strong> — 현재 단계·세션을 표시하고 시작·일시정지·정지·다음을 제어한다.</li>\n<li><strong>워치페이스 컴플리케이션</strong> — <code>뽀모도로 횟수</code>(오늘 이 워치에서 완료한 작업 세션 수, 휴대폰에서 완료한 세션은 제외). v12.0.0부터 <code>남은 시간</code>(워치 타이머의 상태와 남은 시간)도 제공한다.</li>\n<li><strong>작업 세션 중 방해 금지</strong> — 휴대폰 또는 워치의 작업 세션 동안 휴대폰에 앱 전용 방해 금지 자동 규칙을 요청한다(기본 꺼짐, 방해 금지 접근 권한 필요). 워치의 방해 금지는 바꾸지 않는다.</li>\n<li><strong>화면 켜짐 유지</strong> — 휴대폰과 Wear OS 각각 선택. 해당 기기에서 타이머가 실행 중이고 앱이 전면에 있을 때만 적용.</li>\n<li><strong>알림</strong> — 만료 시 소리·진동 반복(최대 30초), Android 14 이상 휴대폰의 전체 화면 완료 화면(선택), 워치의 휴식 종료 알림 화면. 명언 표시를 켜면 워치의 완료 화면에 명언을 보여 준다.</li>\n<li><strong>명언 관리</strong> — 휴대폰 설정에서 워치에 보여 줄 명언을 추가·수정·삭제(1~80자, 최대 50개)하고 기본값으로 되돌린다. 편집하지 않은 목록은 휴대폰 언어의 기본 명언을 따르고, 편집한 목록은 언어와 관계없이 유지되며 워치에 전달된다. 목록이 비면 워치는 내장 명언을 쓴다.</li>\n<li><strong>도움말·정보</strong> — 휴대폰 홈의 <code>?</code> 도움말(포모도로 소개, 워치 앱 설치/실행, 타일·위젯·컴플리케이션 소개, 동영상 튜토리얼). 정보 탭에서 버전 확인, 의견 보내기(간단 메시지·이메일), 리뷰·추천, 광고 개인정보 설정, 광고 제거 구매. v12.0.0부터 정보 탭에서 AI 도우미 wagco에게 사용법을 물어볼 수 있다.</li>\n<li><strong>온보딩</strong> — 휴대폰은 첫 실행 시 공통 온보딩 화면, 워치는 첫 실행 안내 화면.</li>\n</ul>\n",
+      "overview_html": "<h1>Watch Pomodoro Timer — Overview</h1>\n<p>Android 휴대폰 앱과 Wear OS 워치 앱으로 구성된 포모도로 타이머다. 집중·짧은 휴식·긴 휴식을 세션 단위로 반복하며, 휴대폰과 워치는 각자 독립적으로 타이머를 실행한다. 루틴·라벨·공통 설정은 휴대폰이 정본으로 관리해 워치에 전달하고, 워치에서 완료한 기록은 휴대폰으로 모아 통계로 보여 준다. 실행 중인 카운트다운 하나를 두 기기가 함께 보여 주는 구조는 아니다.</p>\n<p>제품 지원·배포 범위는 Android 휴대폰과 Wear OS다. 저장소의 <code>ios/</code>는 현재 빌드·배포하지 않는 보관용 프로젝트다.</p>\n<h2>주요 기능</h2>\n<ul>\n<li><strong>포모도로 타이머</strong> — 작업 → 휴식을 세션 수만큼 반복하고 마지막 세션 뒤 긴 휴식. 작업 1<del>60분, 휴식 1</del>30분, 긴 휴식 5<del>60분, 세션 수 1</del>8 (기본 25/5/15분, 4세션).</li>\n<li><strong>루틴</strong> — 편집 가능한 기본 루틴 + 이름을 붙인 루틴 최대 5개(이름 1~30자). 홈과 설정 상단의 같은 선택기에서 선택·추가·이름 변경·삭제. 선택만으로 타이머를 시작하지 않으며, 실행·일시정지 중인 타이머는 시작 당시 값을 유지한다. 선택한 루틴의 이름과 네 값을 워치에 전달하고 워치에는 루틴 선택 화면이 없다.</li>\n<li><strong>5분 연장과 집중 완료 후 선택</strong> — 실행 중 집중에 5분씩 추가. 자동 재시작이 꺼져 있으면 집중 만료 후 <code>5분 연장</code>·<code>휴식 시작</code>·<code>다음 집중</code> 중에서 고른다(휴대폰·워치 공통).</li>\n<li><strong>집중 라벨</strong> — 1~30자 라벨 최대 20개. 작업 세션에 하나의 라벨을 기록하고 워치에도 라벨 목록을 전달한다.</li>\n<li><strong>기록과 통계</strong> — 오늘의 집중, 최고 기록, 이번 주, 연속 기록, 주간 집중(이번 주·지난주 선 그래프), 집중 패턴(시간대별 분포와 유형), 집중 캘린더. 날짜별·전체 삭제. 워치를 쓰면 기록 화면 위쪽에 워치 연결 상태·마지막 동기화 시각과 수동 동기화 버튼을 보여 준다.</li>\n<li><strong>휴대폰 홈 화면 위젯</strong> — 크기 조절 가능한 위젯 하나. 현재 단계·세션·남은 시간을 표시하고 시작/일시정지 버튼을 제공한다.</li>\n<li><strong>Wear OS 타일</strong> — 현재 단계·세션을 표시하고 시작·일시정지·정지·다음을 제어한다.</li>\n<li><strong>워치페이스 컴플리케이션</strong> — <code>뽀모도로 횟수</code>(오늘 이 워치에서 완료한 작업 세션 수, 휴대폰에서 완료한 세션은 제외). v12.0.0부터 <code>남은 시간</code>(워치 타이머의 상태와 남은 시간)도 제공한다.</li>\n<li><strong>작업 세션 중 방해 금지</strong> — 휴대폰 또는 워치의 작업 세션 동안 휴대폰에 앱 전용 방해 금지 자동 규칙을 요청한다(기본 꺼짐, 방해 금지 접근 권한 필요). 워치의 방해 금지는 바꾸지 않는다.</li>\n<li><strong>화면 켜짐 유지</strong> — 휴대폰과 Wear OS 각각 선택. 해당 기기에서 타이머가 실행 중이고 앱이 전면에 있을 때만 적용.</li>\n<li><strong>알림</strong> — 만료 시 소리·진동 반복(최대 30초), Android 14 이상 휴대폰의 전체 화면 완료 화면(선택), 워치의 휴식 종료 알림 화면. 명언 표시를 켜면 워치의 완료 화면, 휴대폰의 완료 화면과 앱 안의 집중 완료 선택 창에 명언을 보여 준다(알림 문구에는 넣지 않는다).</li>\n<li><strong>명언 관리</strong> — 휴대폰 설정에서 워치에 보여 줄 명언을 추가·수정·삭제(1~80자, 최대 50개)하고 기본값으로 되돌린다. 편집하지 않은 목록은 휴대폰 언어의 기본 명언을 따르고, 편집한 목록은 언어와 관계없이 유지되며 워치에 전달된다. 목록이 비면 워치는 내장 명언을, 휴대폰은 휴대폰 언어의 기본 명언을 쓴다.</li>\n<li><strong>도움말·정보</strong> — 휴대폰 홈의 <code>?</code> 도움말(포모도로 소개, 워치 앱 설치/실행, 타일·위젯·컴플리케이션 소개, Focus Flow 워치페이스 소개와 설치 연결, 동영상 튜토리얼). 정보 탭에서 버전 확인, 의견 보내기(간단 메시지·이메일), 리뷰·추천, 광고 개인정보 설정, 광고 제거 구매. v12.0.0부터 정보 탭에서 AI 도우미 wagco에게 사용법을 물어볼 수 있다.</li>\n<li><strong>온보딩</strong> — 휴대폰은 첫 실행 시 공통 온보딩 화면, 워치는 첫 실행 안내 화면.</li>\n</ul>\n",
       "updates": [
         {
           "version": "v12.0.0",
@@ -1539,9 +1539,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-24T07:46:39.190+09:00",
+      "play_checked_at": "2026-12-25T07:42:36.044+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-24T07:46:39.190+09:00"
+      "last_successful_fetch": "2026-12-25T07:42:36.044+09:00"
     },
     {
       "id": 206,
@@ -1643,9 +1643,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-24T07:46:39.190+09:00",
+      "play_checked_at": "2026-12-25T07:42:36.044+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-24T07:46:39.190+09:00"
+      "last_successful_fetch": "2026-12-25T07:42:36.044+09:00"
     },
     {
       "id": 207,
@@ -1740,9 +1740,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-24T07:46:39.190+09:00",
+      "play_checked_at": "2026-12-25T07:42:36.044+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-24T07:46:39.190+09:00"
+      "last_successful_fetch": "2026-12-25T07:42:36.044+09:00"
     },
     {
       "id": 208,
@@ -1878,9 +1878,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-24T07:46:39.190+09:00",
+      "play_checked_at": "2026-12-25T07:42:36.044+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-24T07:46:39.190+09:00"
+      "last_successful_fetch": "2026-12-25T07:42:36.044+09:00"
     }
   ]
 }
