@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-31T08:28:58.292+09:00",
+  "built_at": "2027-01-01T08:24:03.214+09:00",
   "stats": {
     "total": 24,
     "succeeded": 24,
@@ -112,9 +112,9 @@
       "play_rating": 3.7,
       "play_rating_count": 81,
       "play_status": "ok",
-      "play_checked_at": "2026-12-31T08:28:58.292+09:00",
+      "play_checked_at": "2027-01-01T08:24:03.214+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-31T08:28:58.292+09:00"
+      "last_successful_fetch": "2027-01-01T08:24:03.214+09:00"
     },
     {
       "id": 102,
@@ -162,9 +162,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-31T08:28:58.292+09:00",
+      "play_checked_at": "2027-01-01T08:24:03.214+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-31T08:28:58.292+09:00"
+      "last_successful_fetch": "2027-01-01T08:24:03.214+09:00"
     },
     {
       "id": 107,
@@ -199,9 +199,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-31T08:28:58.292+09:00",
+      "play_checked_at": "2027-01-01T08:24:03.214+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-31T08:28:58.292+09:00"
+      "last_successful_fetch": "2027-01-01T08:24:03.214+09:00"
     },
     {
       "id": 108,
@@ -236,9 +236,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-31T08:28:58.292+09:00",
+      "play_checked_at": "2027-01-01T08:24:03.214+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-31T08:28:58.292+09:00"
+      "last_successful_fetch": "2027-01-01T08:24:03.214+09:00"
     },
     {
       "id": 103,
@@ -274,9 +274,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-31T08:28:58.292+09:00",
+      "play_checked_at": "2027-01-01T08:24:03.214+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-31T08:28:58.292+09:00"
+      "last_successful_fetch": "2027-01-01T08:24:03.214+09:00"
     },
     {
       "id": 104,
@@ -318,9 +318,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-31T08:28:58.292+09:00",
+      "play_checked_at": "2027-01-01T08:24:03.214+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-31T08:28:58.292+09:00"
+      "last_successful_fetch": "2027-01-01T08:24:03.214+09:00"
     },
     {
       "id": 105,
@@ -362,9 +362,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-31T08:28:58.292+09:00",
+      "play_checked_at": "2027-01-01T08:24:03.214+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-31T08:28:58.292+09:00"
+      "last_successful_fetch": "2027-01-01T08:24:03.214+09:00"
     },
     {
       "id": 106,
@@ -400,9 +400,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-31T08:28:58.292+09:00",
+      "play_checked_at": "2027-01-01T08:24:03.214+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-31T08:28:58.292+09:00"
+      "last_successful_fetch": "2027-01-01T08:24:03.214+09:00"
     },
     {
       "id": 109,
@@ -432,9 +432,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-31T08:28:58.292+09:00",
+      "play_checked_at": "2027-01-01T08:24:03.214+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-31T08:28:58.292+09:00"
+      "last_successful_fetch": "2027-01-01T08:24:03.214+09:00"
     },
     {
       "id": 110,
@@ -464,9 +464,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-31T08:28:58.292+09:00",
+      "play_checked_at": "2027-01-01T08:24:03.214+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-31T08:28:58.292+09:00"
+      "last_successful_fetch": "2027-01-01T08:24:03.214+09:00"
     },
     {
       "id": 111,
@@ -496,9 +496,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-31T08:28:58.292+09:00",
+      "play_checked_at": "2027-01-01T08:24:03.214+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-31T08:28:58.292+09:00"
+      "last_successful_fetch": "2027-01-01T08:24:03.214+09:00"
     },
     {
       "id": 112,
@@ -528,9 +528,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-31T08:28:58.292+09:00",
+      "play_checked_at": "2027-01-01T08:24:03.214+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-31T08:28:58.292+09:00"
+      "last_successful_fetch": "2027-01-01T08:24:03.214+09:00"
     },
     {
       "id": 113,
@@ -556,13 +556,13 @@
       "latest_update_label": null,
       "play_version": "1.0.0",
       "play_installs": "10+",
-      "play_updated": "2026-11-14",
+      "play_updated": "2026-11-13",
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-31T08:28:58.292+09:00",
+      "play_checked_at": "2027-01-01T08:24:03.214+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-31T08:28:58.292+09:00"
+      "last_successful_fetch": "2027-01-01T08:24:03.214+09:00"
     },
     {
       "id": 114,
@@ -592,9 +592,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-31T08:28:58.292+09:00",
+      "play_checked_at": "2027-01-01T08:24:03.214+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-31T08:28:58.292+09:00"
+      "last_successful_fetch": "2027-01-01T08:24:03.214+09:00"
     },
     {
       "id": 115,
@@ -624,9 +624,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-31T08:28:58.292+09:00",
+      "play_checked_at": "2027-01-01T08:24:03.214+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-31T08:28:58.292+09:00"
+      "last_successful_fetch": "2027-01-01T08:24:03.214+09:00"
     },
     {
       "id": 200,
@@ -727,15 +727,15 @@
       "latest_update_date": "2026-12-28",
       "latest_update_label": null,
       "icon_url": "https://watch-go.com/200/icon.png",
-      "play_version": "10.2.0",
+      "play_version": "11.0.0",
       "play_installs": "500+",
-      "play_updated": "2026-11-30",
+      "play_updated": "2026-12-28",
       "play_rating": null,
       "play_rating_count": null,
-      "play_status": "parse_failed",
-      "play_checked_at": "2026-12-15T22:49:18.742+09:00",
+      "play_status": "ok",
+      "play_checked_at": "2027-01-01T08:24:03.214+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-31T08:28:58.292+09:00"
+      "last_successful_fetch": "2027-01-01T08:24:03.214+09:00"
     },
     {
       "id": 201,
@@ -925,9 +925,9 @@
       "play_rating": 3.7,
       "play_rating_count": 111,
       "play_status": "ok",
-      "play_checked_at": "2026-12-31T08:28:58.292+09:00",
+      "play_checked_at": "2027-01-01T08:24:03.214+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-31T08:28:58.292+09:00"
+      "last_successful_fetch": "2027-01-01T08:24:03.214+09:00"
     },
     {
       "id": 202,
@@ -1032,11 +1032,11 @@
       "play_installs": "10K+",
       "play_updated": "2026-12-15",
       "play_rating": 4.1,
-      "play_rating_count": 86,
+      "play_rating_count": 87,
       "play_status": "ok",
-      "play_checked_at": "2026-12-31T08:28:58.292+09:00",
+      "play_checked_at": "2027-01-01T08:24:03.214+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-31T08:28:58.292+09:00"
+      "last_successful_fetch": "2027-01-01T08:24:03.214+09:00"
     },
     {
       "id": 203,
@@ -1119,9 +1119,9 @@
       "play_rating": 2.9,
       "play_rating_count": 61,
       "play_status": "ok",
-      "play_checked_at": "2026-12-31T08:28:58.292+09:00",
+      "play_checked_at": "2027-01-01T08:24:03.214+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-31T08:28:58.292+09:00"
+      "last_successful_fetch": "2027-01-01T08:24:03.214+09:00"
     },
     {
       "id": 204,
@@ -1130,7 +1130,7 @@
       "package": "com.watch_go.multicounter",
       "landing": "https://watch-go.com/204",
       "repo": "msaltnet/watch-go-multi-counter",
-      "overview_html": "<h1>Multi Counter — Overview</h1>\n<p>Multi Counter는 Android 폰과 Wear OS 워치에서 1~4개의 카운터로 반복되는 숫자를 세는 앱이다. 폰 앱·홈 위젯·볼륨 키, 워치 앱·타일·워치페이스 컴플리케이션 어디서 눌러도 같은 카운트로 모이고, 끝난 세션은 기록으로 남아 달력·상세 통계·이미지·웹 링크로 돌아볼 수 있다. 운동 반복 수, 뜨개질 단수, 보드게임 점수, 재고·방문자 수, 습관 체크처럼 \"하던 일을 계속하면서 숫자를 잃지 않아야 하는\" 상황을 위해 만들었다. 카운터 구성과 프로필은 폰에서 관리하고 워치는 폰이 보낸 설정으로 카운트에 집중한다.</p>\n<h2>주요 기능</h2>\n<ul>\n<li><strong>카운팅 모드</strong> — 싱글·듀얼·트리플·쿼드(1<del>4개). 탭은 증가, 길게 누르기는 감소(감소 설정이 꺼져 있으면 증가). 값 범위 0</del>99999.</li>\n<li><strong>카운터 개별 설정</strong> — 이름(최대 10자), 색상 또는 사진, 카운트 단위 1<del>100, 루프(1</del>100), 1부터 시작, 목표 0<del>99999(0은 꺼짐), 현재 값 직접 수정 0</del>99999.</li>\n<li><strong>목표</strong> — 목표의 배수에 도달하거나 넘을 때 목표 알림(끔·소리·진동·모두), 선택적으로 목표 자동 초기화. 폰·워치 앱·타일·컴플리케이션이 같은 판정 규칙(<code>CounterGoalRules</code>)을 쓴다.</li>\n<li><strong>정보 행</strong> — 선택한 카운터의 합계 또는 전체 대비 비율을 폰 메인과 4×2·4×4 위젯에 표시.</li>\n<li><strong>카운터 프로필</strong> — 기본 4종(운동·뜨개질·보드게임·일반)과 사용자 프로필 최대 5개. 모드·카운터 슬롯 설정·정보 행·타이머 설정을 저장하고 폰에서 전환하면 워치로 전달된다.</li>\n<li><strong>입력 경로</strong> — 폰 메인, 볼륨 키(싱글 모드), 홈 위젯 6종(2×2·4×1·4×2·4×4, 풀 버튼 2×2·4×1), 워치 앱, 타일, 숫자·목표 진행률 컴플리케이션.</li>\n<li><strong>워치 앱</strong> — 상단 시계, 스톱워치 또는 타이머(1~60분), 싱글 버튼 모드·전체 화면 버튼, 종료 시 초기화(앱을 실제로 닫을 때만).</li>\n<li><strong>세션과 기록</strong> — 세션 종료, 매일 자동 초기화(5분 단위 시각), 기록 목록·달력(날짜·월 합계), 상세(요약·추이·타임라인·시간/일/월 통계), 타이틀 수정.</li>\n<li><strong>공유</strong> — 기록 이미지 공유, 30일 만료 웹 링크 공유와 링크 삭제, 기록 1건 CSV 내보내기.</li>\n<li><strong>수익화</strong> — 배너 광고(UMP 동의 후 로드, 전면 광고는 <code>INTERSTITIAL_ADS_ENABLED = false</code>로 꺼져 있음), 인앱 결제(<code>premium</code>)로 광고 제거.</li>\n<li><strong>다크 모드</strong> — 폰 앱이 시스템 다크 모드를 따른다. 앱 안 설정은 없고 카운터 색·사진·위젯·공유 이미지는 바뀌지 않는다.</li>\n<li><strong>안내와 문의</strong> — 정보 탭의 AI 도우미 wagco와 의견 보내기(간단 메시지·이메일), 워치 연결 이력이 있을 때 첫 탭 <code>카운터</code>의 Counter Dashboard 워치페이스 소개 카드.</li>\n<li><strong>다국어</strong> — 영어 기본에 한국어·일본어·중국어(간체)·독일어·스페인어·프랑스어·이탈리아어·포르투갈어·러시아어·폴란드어·힌디어·인도네시아어(13개 언어).</li>\n</ul>\n",
+      "overview_html": "<h1>Multi Counter — Overview</h1>\n<p>Multi Counter는 Android 폰과 Wear OS 워치에서 1~4개의 카운터로 반복되는 숫자를 세는 앱이다. 폰 앱·홈 위젯·볼륨 키, 워치 앱·타일·워치페이스 컴플리케이션 어디서 눌러도 같은 카운트로 모이고, 끝난 세션은 기록으로 남아 달력·상세 통계·이미지·웹 링크로 돌아볼 수 있다. 운동 반복 수, 뜨개질 단수, 보드게임 점수, 재고·방문자 수, 습관 체크처럼 \"하던 일을 계속하면서 숫자를 잃지 않아야 하는\" 상황을 위해 만들었다. 카운터 구성과 프로필은 폰에서 관리하고 워치는 폰이 보낸 설정으로 카운트에 집중한다.</p>\n<h2>주요 기능</h2>\n<ul>\n<li><strong>카운팅 모드</strong> — 싱글·듀얼·트리플·쿼드(1<del>4개). 탭은 증가, 길게 누르기는 감소(감소 설정이 꺼져 있으면 증가). 값 범위 0</del>99999.</li>\n<li><strong>카운터 개별 설정</strong> — 이름(최대 10자), 색상 또는 사진, 카운트 단위 1<del>100, 루프(1</del>100), 1부터 시작, 목표 0<del>99999(0은 꺼짐), 현재 값 직접 수정 0</del>99999.</li>\n<li><strong>목표</strong> — 목표의 배수에 도달하거나 넘을 때 목표 알림(끔·소리·진동·모두), 선택적으로 목표 자동 초기화. 폰·워치 앱·타일·컴플리케이션이 같은 판정 규칙(<code>CounterGoalRules</code>)을 쓴다.</li>\n<li><strong>정보 행</strong> — 선택한 카운터의 합계 또는 전체 대비 비율을 폰 메인과 4×2·4×4 위젯에 표시.</li>\n<li><strong>카운터 프로필</strong> — 기본 4종(운동·뜨개질·보드게임·일반)과 사용자 프로필 최대 5개. 모드·카운터 슬롯 설정·정보 행·타이머 설정을 저장하고 폰에서 전환하면 워치로 전달된다.</li>\n<li><strong>입력 경로</strong> — 폰 메인, 볼륨 키(싱글 모드), 홈 위젯 6종(2×2·4×1·4×2·4×4, 풀 버튼 2×2·4×1), 워치 앱, 타일, 컴플리케이션 3종(카운터, 카운터 숫자만, 목표 진행률).</li>\n<li><strong>워치 앱</strong> — 상단 시계, 스톱워치 또는 타이머(1~60분), 싱글 버튼 모드·전체 화면 버튼, 종료 시 초기화(앱을 실제로 닫을 때만).</li>\n<li><strong>세션과 기록</strong> — 세션 종료, 매일 자동 초기화(5분 단위 시각), 기록 목록·달력(날짜·월 합계), 상세(요약·추이·타임라인·시간/일/월 통계), 타이틀 수정.</li>\n<li><strong>공유</strong> — 기록 이미지 공유, 30일 만료 웹 링크 공유와 링크 삭제, 기록 1건 CSV 내보내기.</li>\n<li><strong>수익화</strong> — 배너 광고(UMP 동의 후 로드, 전면 광고는 <code>INTERSTITIAL_ADS_ENABLED = false</code>로 꺼져 있음), 인앱 결제(<code>premium</code>)로 광고 제거.</li>\n<li><strong>다크 모드</strong> — 폰 앱이 시스템 다크 모드를 따른다. 앱 안 설정은 없고 카운터 색·사진·위젯·공유 이미지는 바뀌지 않는다.</li>\n<li><strong>안내와 문의</strong> — 정보 탭의 AI 도우미 wagco와 의견 보내기(간단 메시지·이메일), 워치 연결 이력이 있을 때 첫 탭 <code>카운터</code>의 Counter Dashboard 워치페이스 소개 카드.</li>\n<li><strong>다국어</strong> — 영어 기본에 한국어·일본어·중국어(간체)·독일어·스페인어·프랑스어·이탈리아어·포르투갈어·러시아어·폴란드어·힌디어·인도네시아어(13개 언어).</li>\n</ul>\n",
       "updates": [
         {
           "version": "v17.5.0",
@@ -1353,9 +1353,9 @@
       "play_rating": 4.2,
       "play_rating_count": 99,
       "play_status": "ok",
-      "play_checked_at": "2026-12-31T08:28:58.292+09:00",
+      "play_checked_at": "2027-01-01T08:24:03.214+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-31T08:28:58.292+09:00"
+      "last_successful_fetch": "2027-01-01T08:24:03.214+09:00"
     },
     {
       "id": 205,
@@ -1557,9 +1557,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-31T08:28:58.292+09:00",
+      "play_checked_at": "2027-01-01T08:24:03.214+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-31T08:28:58.292+09:00"
+      "last_successful_fetch": "2027-01-01T08:24:03.214+09:00"
     },
     {
       "id": 206,
@@ -1667,9 +1667,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-31T08:28:58.292+09:00",
+      "play_checked_at": "2027-01-01T08:24:03.214+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-31T08:28:58.292+09:00"
+      "last_successful_fetch": "2027-01-01T08:24:03.214+09:00"
     },
     {
       "id": 207,
@@ -1766,13 +1766,13 @@
       "icon_url": "https://watch-go.com/207/icon.png",
       "play_version": "7.0.0",
       "play_installs": "100+",
-      "play_updated": "2026-12-27",
+      "play_updated": "2026-12-26",
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-31T08:28:58.292+09:00",
+      "play_checked_at": "2027-01-01T08:24:03.214+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-31T08:28:58.292+09:00"
+      "last_successful_fetch": "2027-01-01T08:24:03.214+09:00"
     },
     {
       "id": 208,
@@ -1908,15 +1908,15 @@
       "latest_update_date": "2026-12-27",
       "latest_update_label": null,
       "icon_url": "https://watch-go.com/208/icon.png",
-      "play_version": "7.0.0",
+      "play_version": "8.0.0",
       "play_installs": "10K+",
-      "play_updated": "2026-12-20",
+      "play_updated": "2026-12-27",
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2026-12-31T08:28:58.292+09:00",
+      "play_checked_at": "2027-01-01T08:24:03.214+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2026-12-31T08:28:58.292+09:00"
+      "last_successful_fetch": "2027-01-01T08:24:03.214+09:00"
     }
   ]
 }
