@@ -1,8 +1,8 @@
 {
-  "built_at": "2027-01-02T08:27:08.413+09:00",
+  "built_at": "2027-01-03T00:52:04.424+09:00",
   "stats": {
-    "total": 24,
-    "succeeded": 24,
+    "total": 28,
+    "succeeded": 28,
     "no_docs": 0,
     "failed": 0
   },
@@ -108,13 +108,13 @@
       "icon_url": "https://watch-go.com/100/icon.jpg",
       "play_version": "9.0.0",
       "play_installs": "10K+",
-      "play_updated": "2026-12-20",
-      "play_rating": 3.7,
-      "play_rating_count": 81,
+      "play_updated": "2026-12-21",
+      "play_rating": 3.8,
+      "play_rating_count": 82,
       "play_status": "ok",
-      "play_checked_at": "2027-01-02T08:27:08.413+09:00",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2027-01-02T08:27:08.413+09:00"
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
     },
     {
       "id": 102,
@@ -158,13 +158,13 @@
       "icon_url": "https://watch-go.com/102/icon.png",
       "play_version": "2.1.1",
       "play_installs": "1K+",
-      "play_updated": "2026-09-01",
+      "play_updated": "2026-09-02",
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2027-01-02T08:27:08.413+09:00",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2027-01-02T08:27:08.413+09:00"
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
     },
     {
       "id": 107,
@@ -195,13 +195,13 @@
       "latest_update_label": null,
       "play_version": "2.0.1",
       "play_installs": "1K+",
-      "play_updated": "2026-09-01",
+      "play_updated": "2026-09-02",
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2027-01-02T08:27:08.413+09:00",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2027-01-02T08:27:08.413+09:00"
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
     },
     {
       "id": 108,
@@ -232,13 +232,13 @@
       "latest_update_label": null,
       "play_version": "2.0.1",
       "play_installs": "1K+",
-      "play_updated": "2026-09-01",
+      "play_updated": "2026-09-02",
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2027-01-02T08:27:08.413+09:00",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2027-01-02T08:27:08.413+09:00"
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
     },
     {
       "id": 103,
@@ -270,13 +270,13 @@
       "icon_url": "https://watch-go.com/103/icon.png",
       "play_version": "1.0.1",
       "play_installs": "100+",
-      "play_updated": "2026-09-01",
+      "play_updated": "2026-09-02",
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2027-01-02T08:27:08.413+09:00",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2027-01-02T08:27:08.413+09:00"
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
     },
     {
       "id": 104,
@@ -314,13 +314,13 @@
       "icon_url": "https://watch-go.com/104/icon.png",
       "play_version": "2.0.1",
       "play_installs": "500+",
-      "play_updated": "2026-09-01",
+      "play_updated": "2026-09-02",
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2027-01-02T08:27:08.413+09:00",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2027-01-02T08:27:08.413+09:00"
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
     },
     {
       "id": 105,
@@ -358,13 +358,13 @@
       "icon_url": "https://watch-go.com/105/icon.png",
       "play_version": "2.0.1",
       "play_installs": "100+",
-      "play_updated": "2026-09-01",
+      "play_updated": "2026-09-02",
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2027-01-02T08:27:08.413+09:00",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2027-01-02T08:27:08.413+09:00"
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
     },
     {
       "id": 106,
@@ -396,13 +396,13 @@
       "icon_url": "https://watch-go.com/106/icon.png",
       "play_version": "1.0.1",
       "play_installs": "100+",
-      "play_updated": "2026-09-01",
+      "play_updated": "2026-09-02",
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2027-01-02T08:27:08.413+09:00",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2027-01-02T08:27:08.413+09:00"
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
     },
     {
       "id": 109,
@@ -428,13 +428,13 @@
       "icon_url": "https://watch-go.com/109/icon.png",
       "play_version": "1.0.1",
       "play_installs": "100+",
-      "play_updated": "2026-09-01",
+      "play_updated": "2026-09-02",
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2027-01-02T08:27:08.413+09:00",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2027-01-02T08:27:08.413+09:00"
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
     },
     {
       "id": 110,
@@ -460,13 +460,13 @@
       "icon_url": "https://watch-go.com/110/icon.png",
       "play_version": "1.0.1",
       "play_installs": "500+",
-      "play_updated": "2026-09-01",
+      "play_updated": "2026-09-02",
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2027-01-02T08:27:08.413+09:00",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2027-01-02T08:27:08.413+09:00"
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
     },
     {
       "id": 111,
@@ -492,13 +492,13 @@
       "icon_url": "https://watch-go.com/111/icon.png",
       "play_version": "1.0.1",
       "play_installs": "100+",
-      "play_updated": "2026-09-01",
+      "play_updated": "2026-09-02",
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2027-01-02T08:27:08.413+09:00",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2027-01-02T08:27:08.413+09:00"
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
     },
     {
       "id": 112,
@@ -528,9 +528,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2027-01-02T08:27:08.413+09:00",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2027-01-02T08:27:08.413+09:00"
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
     },
     {
       "id": 113,
@@ -560,9 +560,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2027-01-02T08:27:08.413+09:00",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2027-01-02T08:27:08.413+09:00"
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
     },
     {
       "id": 114,
@@ -588,13 +588,13 @@
       "latest_update_label": null,
       "play_version": "1.0.0",
       "play_installs": "1+",
-      "play_updated": "2026-11-20",
+      "play_updated": "2026-11-21",
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2027-01-02T08:27:08.413+09:00",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2027-01-02T08:27:08.413+09:00"
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
     },
     {
       "id": 115,
@@ -620,13 +620,45 @@
       "latest_update_label": null,
       "play_version": "1.0.0",
       "play_installs": "10+",
-      "play_updated": "2026-11-23",
+      "play_updated": "2026-11-24",
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2027-01-02T08:27:08.413+09:00",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2027-01-02T08:27:08.413+09:00"
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
+    },
+    {
+      "id": 116,
+      "name": "Focus Flow: Pomodoro Watchface",
+      "identity": "포모도로 타이머의 남은 시간과 진행 상태를 보여주는 워치페이스",
+      "package": "com.watch_go.focus_flow_wff",
+      "landing": "https://watch-go.com/116/",
+      "repo": "msaltnet/wff-watch-face",
+      "branch": "master",
+      "docs_subdir": "focus-flow-watch-face",
+      "overview_html": "<h1>Focus Flow</h1>\n<p>Focus Flow는 포모도로 집중 시간을 시계에서 확인하는 Wear OS용 포모도로 워치페이스다. Pomodoro Timer 워치 앱의 타이머가 지금 집중인지 휴식인지, 얼마나 남았는지, 오늘 몇 번 끝냈는지를 큰 디지털 시계 아래에 보여준다. 상태 아이콘·남은 시간 텍스트·완료 횟수·탭 동작은 같은 워치에 설치한 Pomodoro Timer 워치 앱(<code>com.watch_go.pomodoro</code>)의 <code>남은 시간</code>·<code>뽀모도로 횟수</code> 컴플리케이션이 제공하고, 워치페이스는 배치·색·연결 안내·항상 켜짐 화면(AOD) 표현만 담당한다. 타이머가 도는 동안 앱이나 타일을 열지 않고 시계에서 남은 시간을 확인하려는 사용자를 위해 만들었다.</p>\n<p>v1.0.0은 2026-12-27 미국·한국 Google Play 공개를 확인했다. <code>남은 시간</code> 컴플리케이션은 Pomodoro Timer v12.0.0부터 들어 있으므로 워치에 v12.0.0 이상이 필요하다.</p>\n<p>Google Play 이름은 <code>Focus Flow: Pomodoro Watchface</code>(한국어 <code>Focus Flow: 포모도로 워치페이스</code>)이고, 워치에 표시되는 이름은 <code>Focus Flow</code>다. 언어별 이름과 문구의 정본은 <a href=\"../../store-info.txt\">store-info.txt</a>다.</p>\n<h2>주요 기능</h2>\n<ul>\n<li><strong>메인 슬롯(500, <code>남은 시간</code>)</strong> — <code>SHORT_TEXT</code>·<code>EMPTY</code> 지원, 화면 전체가 탭 영역(보조 슬롯 상자 제외). 기본 공급자는 Pomodoro Timer <code>TimerComplicationService</code>(<code>SHORT_TEXT</code>), 대체는 <code>EMPTY</code>. 공급자의 단색 아이콘(40px)과 텍스트(54px)를 시계 다음으로 큰 요소로 그린다.</li>\n<li><strong>타이머 상태</strong> — 앱이 보내는 아이콘으로 구별한다: 집중 실행 모래시계, 휴식·긴 휴식 실행 커피잔, 일시정지 일시정지 표시, 집중 완료 체크, 대기 재생 표시. 텍스트는 실행 중 <code>mm:ss</code> 카운트다운(60분 이상은 <code>1h 2m</code> 형식), 일시정지는 멈춘 <code>mm:ss</code>, 완료는 <code>00:00</code>, 대기는 다음 세션 길이다(일시정지·대기는 60분이 넘어도 <code>65:00</code>처럼 분:초). 워치페이스는 텍스트를 계산하거나 형식을 바꾸지 않는다.</li>\n<li><strong>보조 슬롯(501, <code>아래쪽</code>)</strong> — <code>SHORT_TEXT</code>·<code>RANGED_VALUE</code>·<code>EMPTY</code> 지원, 하단 중앙, 탭 상자 104×96. 기본 공급자는 Pomodoro Timer <code>PomodoroComplicationService</code>(<code>SHORT_TEXT</code>, 오늘 완료한 집중 횟수), 대체는 <code>EMPTY</code>.</li>\n<li><strong>연결 안내</strong> — 메인 슬롯이 <code>EMPTY</code>이거나 <code>SHORT_TEXT</code>인데 텍스트가 없으면 상태 아이콘 자리에 점선 원, 그 아래에 \"타이머 연결 · Pomodoro Timer\" 안내(14개 언어)를 표시한다. 시계·날짜는 그대로다.</li>\n<li><strong>탭</strong> — 화면 탭은 메인 슬롯 공급자의 탭 동작(Pomodoro Timer 타이머 화면 열기)으로 간다. 보조 슬롯 상자 안의 탭만 보조 슬롯이 받는다. 워치페이스에서 타이머를 시작·일시정지·종료할 수는 없다.</li>\n<li><strong>시간·날짜</strong> — 흰색 Anton 시간(기기 12/24시간 설정), 위쪽 날짜(월 이름·일).</li>\n<li><strong>강조 색상 6종</strong> — 민트(기본)·블루·라임·앰버·코랄·라벤더. 상태 아이콘·보조 슬롯·안내의 앱 이름에 적용한다. 상태에 따라 색이 바뀌지는 않는다.</li>\n<li><strong>최소 AOD</strong> — 흰색 시간과 회색 상태 아이콘만 표시한다. 남은 시간 숫자·날짜·보조 슬롯·연결 안내는 숨긴다(AOD는 분당 한 번만 갱신되어 초 자리가 멈춰 보이기 때문).</li>\n<li><strong>다른 공급자 지정 가능</strong> — 두 슬롯 모두 편집기에서 다른 공급자로 바꿀 수 있다. 메인 슬롯은 다른 <code>SHORT_TEXT</code> 공급자의 아이콘·텍스트를 같은 자리에 그리고, 긴 텍스트는 줄임표로 줄인다.</li>\n</ul>\n",
+      "updates": [
+        {
+          "version": "v1.0.0",
+          "date": "2026-12-20",
+          "label": null,
+          "items_html": "<p>Pomodoro Timer와 함께 쓰는 Wear OS용 포모도로 워치페이스의 첫 버전입니다.</p>\n<ul>\n<li><strong>타이머 상태와 남은 시간</strong> · Pomodoro Timer 워치 앱의 <strong>남은 시간</strong> 컴플리케이션을 연결하면 큰 시계 아래에 상태 아이콘(집중·휴식·일시정지·완료·대기)과 남은 시간이 표시됩니다. 타이머가 도는 동안 숫자가 1초씩 줄어듭니다.</li>\n<li><strong>오늘 완료 횟수와 탭</strong> · 아래쪽 칸에 오늘 끝낸 집중 횟수가 표시됩니다. 화면을 누르면 Pomodoro Timer의 타이머 화면이 열립니다.</li>\n<li><strong>화면 꾸미기</strong> · 강조 색상 6가지를 제공하고, 두 슬롯 모두 다른 공급자로 바꿀 수 있습니다. 항상 켜짐 화면에는 시간과 흐린 상태 아이콘만 표시됩니다.</li>\n</ul>\n<p><strong>남은 시간</strong> 컴플리케이션이 포함된 Pomodoro Timer v12.0.0 이상이 워치에 필요하며, 워치에서 실행한 타이머만 표시합니다. 연결 전에는 <code>타이머 연결</code> 안내가 보입니다.</p>\n<p><a href=\"user-guide.md\">타이머 연결 방법</a></p>\n"
+        }
+      ],
+      "latest_version": "v1.0.0",
+      "latest_update_date": "2026-12-20",
+      "latest_update_label": null,
+      "icon_url": "https://watch-go.com/116/icon.png",
+      "play_version": "1.0.0",
+      "play_installs": "1+",
+      "play_updated": "2026-12-20",
+      "play_rating": null,
+      "play_rating_count": null,
+      "play_status": "ok",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
+      "fetch_status": "ok",
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
     },
     {
       "id": 200,
@@ -733,9 +765,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2027-01-02T08:27:08.413+09:00",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2027-01-02T08:27:08.413+09:00"
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
     },
     {
       "id": 201,
@@ -925,9 +957,9 @@
       "play_rating": 3.7,
       "play_rating_count": 111,
       "play_status": "ok",
-      "play_checked_at": "2027-01-02T08:27:08.413+09:00",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2027-01-02T08:27:08.413+09:00"
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
     },
     {
       "id": 202,
@@ -1030,13 +1062,13 @@
       "icon_url": "https://watch-go.com/202/icon.png",
       "play_version": "10.0.0",
       "play_installs": "10K+",
-      "play_updated": "2026-12-15",
+      "play_updated": "2026-12-16",
       "play_rating": 4.1,
-      "play_rating_count": 87,
+      "play_rating_count": 86,
       "play_status": "ok",
-      "play_checked_at": "2027-01-02T08:27:08.413+09:00",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2027-01-02T08:27:08.413+09:00"
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
     },
     {
       "id": 203,
@@ -1119,9 +1151,9 @@
       "play_rating": 2.9,
       "play_rating_count": 61,
       "play_status": "ok",
-      "play_checked_at": "2027-01-02T08:27:08.413+09:00",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2027-01-02T08:27:08.413+09:00"
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
     },
     {
       "id": 204,
@@ -1349,13 +1381,13 @@
       "icon_url": "https://watch-go.com/204/icon.jpg",
       "play_version": "17.5.0",
       "play_installs": "10K+",
-      "play_updated": "2026-12-25",
+      "play_updated": "2026-12-26",
       "play_rating": 4.2,
       "play_rating_count": 99,
       "play_status": "ok",
-      "play_checked_at": "2027-01-02T08:27:08.413+09:00",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2027-01-02T08:27:08.413+09:00"
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
     },
     {
       "id": 205,
@@ -1557,9 +1589,9 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2027-01-02T08:27:08.413+09:00",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2027-01-02T08:27:08.413+09:00"
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
     },
     {
       "id": 206,
@@ -1663,13 +1695,13 @@
       "icon_url": "https://watch-go.com/206/icon.png",
       "play_version": "6.0.0",
       "play_installs": "10K+",
-      "play_updated": "2026-12-16",
+      "play_updated": "2026-12-17",
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2027-01-02T08:27:08.413+09:00",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2027-01-02T08:27:08.413+09:00"
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
     },
     {
       "id": 207,
@@ -1766,13 +1798,13 @@
       "icon_url": "https://watch-go.com/207/icon.png",
       "play_version": "7.0.0",
       "play_installs": "100+",
-      "play_updated": "2026-12-26",
+      "play_updated": "2026-12-27",
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2027-01-02T08:27:08.413+09:00",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2027-01-02T08:27:08.413+09:00"
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
     },
     {
       "id": 208,
@@ -1914,9 +1946,118 @@
       "play_rating": null,
       "play_rating_count": null,
       "play_status": "ok",
-      "play_checked_at": "2027-01-02T08:27:08.413+09:00",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
       "fetch_status": "ok",
-      "last_successful_fetch": "2027-01-02T08:27:08.413+09:00"
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
+    },
+    {
+      "id": 210,
+      "name": "OurFrame",
+      "identity": "소중한 사람과 나눈 사진을 휴대폰 위젯과 워치에서 보는 앱",
+      "package": "com.watch_go.watchtogether",
+      "landing": "https://watch-go.com/210/",
+      "repo": "msaltnet/watch-together",
+      "overview_html": "<h1>OurFrame — Overview</h1>\n<p>OurFrame은 커플을 중심으로 가족·친구까지, 두 사람이 사진을 공유하고 휴대폰 홈 화면 위젯과 손목에서 보는 앱이다. 한 사람과 연결해 새로 찍은 사진이나 갤러리 사진을 보내면, 받은 사진이 상대의 앱·위젯·워치에 자동으로 표시된다. 워치는 선택 사항이다.</p>\n<p>이 문서는 v1.0.0(2026-12-19) 기준이다.</p>\n<h2>주요 기능</h2>\n<ul>\n<li><strong>1:1 연결</strong> — 초대 링크를 공유하거나 QR 코드를 보여 주고 받는 쪽에서 수락한다. 앱이 링크로 열리지 않으면 받은 링크를 붙여넣어 연결한다.</li>\n<li><strong>사진 공유</strong> — 촬영하거나 갤러리에서 고른 사진의 구도를 조정해 전송한다. 받은 사진에 하트를 보내거나 사진으로 답장할 수 있다.</li>\n<li><strong>릴레이</strong> — 원하는 두 사람은 홈에서 한 번 눌러 사진 릴레이를 시작한다. 번갈아 사진을 보내고, 홈에 누구 차례인지와 남은 시간이 보인다. 밤처럼 쉬는 시간에는 시간이 줄지 않으며 쉬는 시간은 직접 정한다. 쓰지 않아도 사진 공유는 그대로다.</li>\n<li><strong>추억</strong> — 이 휴대폰에 남은 사진을 달력으로 찾아보고, 하루·한 주·한 달이나 지난 릴레이의 사진을 스토리로 이어 보거나 고른 사진만 슬라이드로 본다.</li>\n<li><strong>종단간 암호화</strong> — 사진은 보내는 휴대폰에서 암호화되어 서버에는 암호문만 저장되고, 받는 휴대폰에서만 열린다. 사진을 여는 키는 서버를 거치지 않고 연결 링크·QR 코드로만 두 사람 사이에 전달되므로 서버와 운영자도 사진을 볼 수 없다. 키 백업·복구는 없으며, 휴대폰에 키가 없으면 연결을 끊고 새 링크로 다시 연결한다.</li>\n<li><strong>휴대폰과 워치에서 보기</strong> — 앱의 받은 사진, 홈 화면 위젯(2×2, 4×4), Wear OS 앱과 타일에서 볼 수 있다. 이미지 컴플리케이션을 지원하는 워치페이스에서는 OurFrame 사진을 선택할 수 있다. 위젯·타일·컴플리케이션은 가장 최근에 받은 사진 한 장을 표시하고, 이전 사진은 앱에서, 최근 20장까지는 워치 앱에서도 넘겨 본다. 설정의 \"워치페이스 터치\"를 \"다음 사진\"으로 바꾸면 컴플리케이션을 누를 때마다 이전 사진으로 넘어간다.</li>\n<li><strong>보관과 연결 해제</strong> — 서버 전송 항목은 등록 완료 후 30일간 보관한다. 받은 로컬 사진은 연결된 동안 유지하며 한 장씩 이 휴대폰에서 삭제할 수 있다(출시 전, #156). 연결을 끊으면 공유 데이터와 앱의 받은 사진을 정리한다. 갤러리 원본은 남는다.</li>\n<li><strong>익명 계정</strong> — 로그인 없이 익명 계정을 쓴다. 앱 삭제·데이터 초기화·휴대폰 변경 뒤에는 연결이 끊어질 수 있고, 상대가 기존 연결을 끊은 뒤 새 링크로 다시 연결한다.</li>\n</ul>\n",
+      "updates": [
+        {
+          "version": "v1.0.0",
+          "date": "2026-12-19",
+          "label": null,
+          "items_html": "<ul>\n<li>초대 링크나 QR 코드로 한 사람과 연결하고 사진을 주고받을 수 있습니다. 앱이 링크로 열리지 않으면 받은 링크를 붙여넣어 연결할 수 있습니다.</li>\n<li>사진은 휴대폰에서 암호화된 뒤 전송되어 서버도 사진을 볼 수 없습니다. 사진을 여는 키가 없는 휴대폰에서는 연결을 끊고 새 링크로 다시 연결하도록 안내합니다.</li>\n<li>카메라와 갤러리에서 사진을 고르고, 자른 결과를 확인한 뒤 보낼 수 있습니다.</li>\n<li>받은 사진을 앱과 홈 화면 위젯(2×2, 4×4), 연결된 Wear OS 워치의 앱·타일·워치페이스에서 볼 수 있습니다.</li>\n<li>새 사진 알림, 사진에 하트 보내기, 전송 실패 시 다시 시도하는 흐름을 제공합니다.</li>\n<li>연결을 끊기 전에 삭제되는 공유 사진과 갤러리에 남는 원본을 확인할 수 있습니다.</li>\n<li>앱 정보 화면에서 AI 도우미 wagco에게 앱 사용법을 물어볼 수 있습니다.</li>\n</ul>\n<p><a href=\"user-guide.md\">사용 가이드</a></p>\n"
+        }
+      ],
+      "latest_version": "v1.0.0",
+      "latest_update_date": "2026-12-19",
+      "latest_update_label": null,
+      "icon_url": "https://watch-go.com/210/icon.png",
+      "play_version": "1.0.0",
+      "play_installs": "5+",
+      "play_updated": "2026-12-19",
+      "play_rating": null,
+      "play_rating_count": null,
+      "play_status": "ok",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
+      "fetch_status": "ok",
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
+    },
+    {
+      "id": 211,
+      "name": "ScoreAmp",
+      "identity": "휴대폰과 워치에서 경기 점수를 기록하는 스코어보드 앱",
+      "package": "com.watch_go.scoreamp",
+      "landing": "https://watch-go.com/211/",
+      "repo": "msaltnet/score-amp",
+      "play_no_version": true,
+      "overview_html": "<h1>ScoreAmp — Overview</h1>\n<p>ScoreAmp is a sports scoreboard app for Android and Wear OS. Tap the side that won the rally (in\nbasketball, the points scored): the app follows the rules of the sport, shows the score in big numbers and reads it aloud. This document\ndescribes version <code>1.2.0</code> of the phone and watch apps.</p>\n",
+      "updates": [
+        {
+          "version": "v1.2.0",
+          "date": null,
+          "label": "2027-01-01",
+          "items_html": "<p>휴대폰 앱과 워치 앱이 함께 바뀝니다. 두 앱을 모두 업데이트해야 아래 내용이 온전히 적용됩니다.</p>\n<h3>기록과 통계 (휴대폰)</h3>\n<ul>\n<li>휴대폰 앱 아래쪽에 <strong>경기</strong>, <strong>기록</strong>, <strong>통계</strong> 세 탭이 생겼습니다.</li>\n<li><strong>통계</strong>에서 종목과 기간별로 경기 수, 승·패·무, 승률, 최근 10경기 결과를 볼 수 있습니다. 숫자를 누르면 해당하는 경기 목록이 열립니다.</li>\n<li>경기마다 <strong>내 팀</strong>을 정할 수 있습니다. 설정의 <strong>내 팀 기본값</strong>으로 새 경기에 자동으로 적을 수도 있습니다.</li>\n<li><strong>기록</strong>이 날짜별로 묶이고 그날의 경기 수와 승패가 나옵니다. 종목·기간으로 골라 보고, 하루 결과를 한 번에 공유할 수 있습니다.</li>\n<li>경기 상세에서 <strong>점수 흐름</strong> 그래프와 <strong>소요 시간</strong>을 볼 수 있습니다.</li>\n<li>경기가 끝나면 경기 화면에서 바로 <strong>결과 보기</strong>와 <strong>재경기</strong>를 누를 수 있습니다.</li>\n</ul>\n<h3>연결과 배터리</h3>\n<ul>\n<li>닫아 둔 앱이 다른 기기 때문에 저절로 다시 실행되지 않습니다. 휴대폰 앱을 열어 두어도 닫은 워치 앱은 닫힌 채로 있고, 반대도 같습니다.</li>\n<li>워치 앱을 연 채 화면이 꺼지면 워치가 휴대폰에 계속 신호를 보내던 문제를 고쳤습니다.</li>\n<li>점수, <strong>워치로</strong>, <strong>가져오기</strong>, 기록 삭제처럼 전달할 내용이 있을 때만 다른 기기의 앱이 잠시 실행되어 받습니다.</li>\n<li>워치 앱을 닫거나 워치 화면이 꺼져도 워치가 연결되어 있으면 휴대폰에 <strong>연결 끊김</strong>으로 보이지 않습니다.</li>\n<li>워치로 진행하는 농구 경기의 시계는 워치 화면이 꺼져 있는 동안 휴대폰에 마지막으로 확인한 시간으로 보입니다.</li>\n<li>닫은 휴대폰 앱이 배터리를 계속 쓰던 문제를 고쳤습니다.</li>\n</ul>\n<h3>앱 정보와 도우미</h3>\n<ul>\n<li>휴대폰의 앱 정보 화면에서 <strong>개인정보처리방침</strong>을 열 수 있습니다.</li>\n<li>AI 도우미 wagco의 입력창 아래에 질문이 서버를 거쳐 외부 AI로 전송된다고 안내합니다.</li>\n<li>휴대폰 언어가 인도네시아어일 때 wagco의 인도네시아어 답변에 다른 언어로 답했다는 안내가 붙지 않습니다.</li>\n</ul>\n"
+        },
+        {
+          "version": "v1.0.1",
+          "date": null,
+          "label": "2026-12-23",
+          "items_html": "<p>휴대폰 앱은 기능 변경 없이 버전만 맞췄습니다.</p>\n<ul>\n<li>워치에서 앱을 열 때 검은 배경에 앱 아이콘이 보입니다.</li>\n</ul>\n"
+        },
+        {
+          "version": "v1.0.0",
+          "date": null,
+          "label": "2026-12-18",
+          "items_html": "<p>첫 정식 버전입니다.</p>\n<ul>\n<li>배드민턴, 피클볼, 탁구, 농구, 테니스 점수를 종목 규칙에 따라 기록할 수 있습니다.</li>\n<li>가로 점수판에서 점수와 경기 진행을 보고, 휴대폰 음성으로 현재 점수를 들을 수 있습니다.</li>\n<li>연결된 Wear OS 워치를 입력 기기로 선택해 손목에서 점수를 기록할 수 있습니다.</li>\n<li>두 팀의 색을 8색 중에서 골라 유니폼과 맞출 수 있습니다.</li>\n<li>진행 중인 경기를 이어가고 완료한 결과를 텍스트나 이미지로 공유할 수 있습니다.</li>\n<li>홈에서 종목을 누르면 그 종목에서 마지막으로 시작한 규칙과 단식/복식으로 경기 준비 화면이 열리고, <strong>기본 규칙으로</strong>를 눌러 기본 규칙으로 돌아갈 수 있습니다.</li>\n<li>게임·세트·매치 포인트와 코트 체인지를 휴대폰 음성으로 알려 주고, 경기 화면과 가로 점수판에도 보여 줍니다. 워치로 입력한 경기도 같습니다.</li>\n<li>앱 정보 화면에서 AI 도우미 wagco에게 앱 사용법을 물어볼 수 있습니다.</li>\n</ul>\n<p><a href=\"user-guide.md\">사용 가이드</a></p>\n"
+        }
+      ],
+      "latest_version": "v1.2.0",
+      "latest_update_date": null,
+      "latest_update_label": "2027-01-01",
+      "icon_url": "https://watch-go.com/211/icon.png",
+      "play_version": null,
+      "play_installs": "5+",
+      "play_updated": "2026-12-25",
+      "play_rating": null,
+      "play_rating_count": null,
+      "play_status": "ok",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
+      "fetch_status": "ok",
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
+    },
+    {
+      "id": 212,
+      "name": "Watch Face Maker",
+      "identity": "사진과 시계 스타일을 골라 나만의 Wear OS 워치페이스를 만드는 앱",
+      "package": "com.watch_go.watchfacemaker",
+      "landing": "https://watch-go.com/212/",
+      "repo": "msaltnet/watch-face-maker",
+      "overview_html": "<h1>Watch Face Maker — Overview</h1>\n<p>Watch Face Maker(한국어 이름 워치페이스 메이커)는 Android 휴대전화에서 내 사진과 디지털 시계로 워치페이스를 디자인하고, 연결된 Wear OS 워치에 적용하는 앱이다. 가족·반려동물·여행 사진을 손목에서 보고 싶지만 복잡한 디자인 도구는 부담스러운 사람을 위해 만들었다. 이 문서는 v1.0.0 기준이다. v1.0.0은 2026-12-20에 Google Play 검토로 전송했고, 같은 날 기준 아직 공개되지 않았다.</p>\n<p>Google Play 제목은 영어 <code>Custom Photo Watch Face Maker</code>, 한국어 <code>사진 워치페이스 메이커: 나만의 시계 꾸미기</code>다. 설치 뒤 기기에 보이는 이름은 <code>Watch Face Maker</code>, 한국어 <code>워치페이스 메이커</code>다.</p>\n<h2>주요 기능</h2>\n<ul>\n<li><strong>사진 워치페이스</strong> — 사진을 고르고 드래그·핀치로 보일 부분을 맞춘다.</li>\n<li><strong>샘플 4개로 시작(v1.0.1, 개발 중)</strong> — 기본, 하루(아침·낮·밤), 글꼴과 색, 사진이 주인공 중 하나를 고르면 복사본이 내 디자인이 되고, 사진을 바꾸거나 그대로 적용한다.</li>\n<li><strong>시계 꾸미기</strong> — 디지털 시계의 위치, 크기, 색(12가지), 글꼴(3가지), 12시간·24시간·워치 설정 형식을 고른다.</li>\n<li><strong>시간대별 디자인</strong> — 하루를 최대 4개 시간대로 나눠 시간대마다 사진과 시계를 따로 정한다.</li>\n<li><strong>미리보기</strong> — 원형 화면 안내선과 상시 표시(AOD) 화면을 편집 중에 확인한다.</li>\n<li><strong>내 워치페이스</strong> — 디자인을 휴대전화에 여러 개 보관하고 이름 변경·복제·삭제한다.</li>\n<li><strong>파일로 보내기·가져오기(v1.0.1, 개발 중)</strong> — 디자인 하나를 사진과 함께 <code>.wfm</code> 파일로 만들어 공유 창으로 보내고, 받은 파일을 미리 본 뒤 새 디자인으로 추가한다.</li>\n<li><strong>워치에 적용</strong> — 휴대전화에서 워치페이스를 만들고 검증해 워치로 보내 설치한다. 진행 단계와 결과를 보여 준다.</li>\n<li><strong>무료와 개인정보</strong> — 광고·계정·인앱 구매가 없다. 앱은 사진과 디자인을 서버로 올리지 않는다. v1.0.0은 인터넷 권한이 없다.</li>\n<li><strong>도움말 및 문의(v1.0.1, 개발 중)</strong> — <code>워치 · 정보</code>에서 watch-go 공통 도움말 화면을 연다. AI 도우미 wagco 질문, 앱 내 의견 보내기·메일 문의, 공유를 제공한다. 이 두 전송에만 인터넷을 쓰며 사진·디자인은 보내지 않는다.</li>\n</ul>\n<p>워치 적용에는 Wear OS 6 이상 워치가 필요하고 워치에도 앱을 설치해야 한다. 워치에는 이 앱의 워치페이스가 한 번에 하나만 유지되며, 휴대전화에 보관하는 디자인 수와는 별개다.</p>\n",
+      "updates": [
+        {
+          "version": "v1.0.1",
+          "date": null,
+          "label": "개발 중",
+          "items_html": "<ul>\n<li><code>지금 워치에</code> 카드를 간단하게 바꿨습니다. 카드를 누르면 편집 화면이 열리고, 디자인을 수정한 날짜를 보여 줍니다.</li>\n<li>디자인 카드와 편집 화면의 적용 버튼을 워치 아이콘과 <code>적용</code>으로 바꿨습니다.</li>\n<li>편집 화면 아래쪽 탭을 아이콘으로만 보여 줍니다. TalkBack은 탭 이름을 읽어 줍니다.</li>\n<li>시간 형식의 <code>워치 설정</code>을 <code>자동</code>으로 바꿨습니다. 동작은 같습니다.</li>\n<li>다크 모드에서 카드와 대화 창이 배경과 잘 구분되도록 색을 바꿨습니다.</li>\n<li>디자인 카드의 <code>적용</code>에 테두리를 넣어 버튼으로 보이게 했습니다.</li>\n<li>편집 화면에서 선택한 탭을 채운 골드색 아이콘으로 보여 줍니다.</li>\n<li>편집 화면의 시간대 띠에 0시부터 24시까지의 눈금과 지금 시각 표시를 넣었습니다.</li>\n<li><code>시간대</code> 탭을 하루 24시간 막대로 바꿨습니다. 시간대 사이의 손잡이를 끌어 시각을 바꾸고, 나눌 위치를 눌러 정한 뒤 나눌 수 있습니다.</li>\n<li>시간대의 시각을 정하는 창을 새로 만들었습니다. 시작과 끝을 한 번에 고를 수 있고, 고를 수 있는 시각만 나오며, 앞뒤 시간대가 어떻게 바뀌는지 보여 줍니다.</li>\n<li><code>워치 · 정보</code>에 <code>도움말 및 문의</code>를 추가했습니다. AI 도우미 wagco에게 앱 사용법을 묻고, 의견을 보내거나 메일로 문의하고, 앱을 공유할 수 있습니다. 이 기능에만 인터넷을 쓰며 사진과 디자인은 보내지 않습니다.</li>\n<li><code>도움말 및 문의</code>에서 개인정보처리방침을 열 수 있습니다. AI 도우미 질문 화면은 질문이 서버를 거쳐 외부 AI로 전송된다고 알려 줍니다.</li>\n<li>만든 워치페이스를 사진이 포함된 파일로 보낼 수 있습니다. 디자인 카드의 더보기 메뉴에서 <code>파일로 보내기</code>를 누르고 보낼 앱을 고르세요.</li>\n<li>받은 워치페이스 파일을 <code>가져오기</code>로 열어 미리 보고 내 디자인으로 추가할 수 있습니다.</li>\n<li>샘플 4개로 바로 시작할 수 있습니다. 첫 화면이나 <code>새 디자인</code>에서 샘플을 고르고, 사진을 내 사진으로 바꾸거나 그대로 적용하세요.</li>\n</ul>\n"
+        },
+        {
+          "version": "v1.0.0",
+          "date": "2026-12-20",
+          "label": null,
+          "items_html": "<ul>\n<li>첫 버전입니다. 휴대전화에서 내 사진으로 워치페이스를 만들고 Wear OS 6 이상 워치에 적용할 수 있습니다.</li>\n<li>디지털 시계의 위치·크기·색(12가지)·글꼴(3가지)과 12시간·24시간·워치 설정 형식을 고를 수 있습니다.</li>\n<li>하루를 최대 4개 시간대로 나눠 시간대마다 사진과 시계를 정할 수 있습니다.</li>\n<li>디자인을 여러 개 보관하고 이름 변경·복제·삭제할 수 있으며, 지금 워치에 있는 디자인을 확인할 수 있습니다.</li>\n<li>적용 진행 단계와 결과를 보여 주고, 워치에서 직접 골라야 할 때는 방법을 안내합니다.</li>\n<li>무료이며 광고·계정·인앱 구매가 없습니다. 앱 화면은 한국어·영어를 포함한 13개 언어를 지원합니다.</li>\n</ul>\n"
+        }
+      ],
+      "latest_version": "v1.0.1",
+      "latest_update_date": null,
+      "latest_update_label": "개발 중",
+      "icon_url": "https://watch-go.com/212/icon.png",
+      "play_version": "1.0.0",
+      "play_installs": "10+",
+      "play_updated": "2026-12-20",
+      "play_rating": null,
+      "play_rating_count": null,
+      "play_status": "ok",
+      "play_checked_at": "2027-01-03T00:52:04.424+09:00",
+      "fetch_status": "ok",
+      "last_successful_fetch": "2027-01-03T00:52:04.424+09:00"
     }
   ]
 }
